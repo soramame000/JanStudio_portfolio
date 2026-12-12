@@ -25,6 +25,7 @@
 - `confirmed`: 使用レンズ（NIKKOR Z 24-70 f/2.8 S, 24-120 f/4 S, 70-200 f/2.8 VR S, 180-600 f/5.6-6.3 VR, 50 f/1.8 S, MC 50 f/2.8, FE 50-150 F2 GM, Sony FE 28-70mm F3.5-5.6 OSS II（SEL28702）, Sony E PZ 18-105mm F4 G OSS（SELP18105G）, TAMRON 150-500mm F/5-6.7 Di III VC VXD）を公開する（2026-10-26 本人確認）
 - `confirmed`: Sony E PZ 18-105mm F4 G OSS（SELP18105G）は2026-10-26本人がメーカー・型番を確認して追加指定。[ソニー公式製品情報](https://www.sony.jp/ichigan/products/SELP18105G/)で名称を照合。
 - 機材更新の根拠（2026-10-26）: 本人指定により Nikon Z fc・Sony α6000 を削除し、Sony α7 V・Sony 28-70mm キットレンズ・TAMRON 150-500mm を追加。タムロンの当初入力「50-150」は本人が「150-500」に訂正。正式名称は [メーカー製品情報](https://www.tamron.com/jp/consumer/lenses/a057/) で照合。Sony 28-70mm は本人が「α7 Vについているレンズ」と確認。[ソニー公式のα7 V製品情報](https://www.sony.jp/ichigan/products/ILCE-7M5/) に記載されたILCE-7M5M同梱レンズ「FE 28-70mm F3.5-5.6 OSS II（SEL28702）」へ表記を確定。
+- `confirmed`: 2026-12-12、本人提供の一覧で機材を更新。ボディ：Nikon Z9 / Z7II / Z6III / Z5、Sony α9 III / α7 V / ZV-E10 II、Canon EOS RP。レンズ：NIKKOR Z 24-70mm f/2.8 S、24-120mm f/4 S、70-200mm f/2.8 VR S、180-600mm f/5.6-6.3 VR、50mm f/1.8 S、MC 50mm f/2.8、40mm f/2／FE 50-150mm F2 GM、FE 28-70mm F3.5-5.6 OSS、E PZ 18-105mm F4 G OSS、Sigma 50mm F1.2 DG DN | Art、Tamron 150-500mm F/5-6.7 Di III VC VXD、Tamron 20mm F/2.8 Di III OSD M1:2／RF45mm F1.2 STM。上の旧記載より優先。
 - `confirmed`: ライティング機材（Godox V1Pro Nikon / V100S Sony / AD300Pro）を公開する
 - `confirmed`: メモリーカード（SD・CFexpress 256GB〜1TB複数運用）を公開する
 - `confirmed`: 健康情報（双極性障害・ADHD）を公開する
