@@ -5,7 +5,8 @@
 /services /for-business 301
 /journal /works 302
 /journal/* /works 302
-/project /photographs 301
-/project/* /photographs 301
+/project /works 301
+/project/* /works 301
 /apps / 301
 /apps/* / 301
+/photographs /works 301

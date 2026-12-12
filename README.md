@@ -15,9 +15,11 @@ Node.jsによる静的生成とCloudflare Pages Functionsを使います。公�
 
 2026-12-12、所有者の指示により、価格と購入欄の表示をやめ、全作品を個別相談にしました。作品ページ・Collecting・Craftsmanship・Legal・llms.txt・検索用の説明文に金額を出しません。`content/shop.json` の段階価格や決済まわりの設定・コードは残していますが、公開ページには表示されません。受賞作は14作品・受賞歴27件です。
 
+2026-12-12、所有者の指示により Photographs ページ（`/photographs`）を削除し、`/works` へ301転送にしました。
+
 ## 公開ページ
 
-`/`、`/works`、各 `/works/{id}`、`/works/after-the-rite`、`/collecting`、`/craftsmanship`、`/for-business`、`/about`、`/photographs`、`/private-viewing`、`/legal`。
+`/`、`/works`、各 `/works/{id}`、`/works/after-the-rite`、`/collecting`、`/craftsmanship`、`/for-business`、`/about`、`/private-viewing`、`/legal`。
 
 作品一覧から各作品の独立URLへ進めます。`/collecting` は限定数・AP・用紙サイズ・サイン・COA・価格・配送条件を説明する常設ガイドです。JournalとSNSの運用を前提にしません。旧 `/awards/:slug` は `/works/:slug` へ301、旧Journalは `/works` へ302です。
 

@@ -16,6 +16,5 @@ Conjureはサイン・作品証明書付き。限定数は検討中です。
 - [Craftsmanship](https://janstudio.app/craftsmanship)
 - [For Business](https://janstudio.app/for-business)
 - [Artist](https://janstudio.app/about)
-- [Photographs](https://janstudio.app/photographs)
 - [Private Viewing](https://janstudio.app/private-viewing)
 - [Legal & Privacy](https://janstudio.app/legal)

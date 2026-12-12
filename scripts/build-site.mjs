@@ -16,7 +16,7 @@ export async function buildSite() {
     '/':homePage(works,shop), '/works':editionsPage(works,shop),
     ...Object.fromEntries(works.map(w=>[`/works/${w.id}`,artworkPage(w,works,shop)])),
     '/works/after-the-rite':seriesPage(collection.series,works,shop),
-    '/about':aboutPage(collection.works), '/photographs':photographsPage(photos),
+    '/about':aboutPage(collection.works),
     ...auxiliaryPages(works,shop)
   };
   for(const asset of ['css/gallery.css','js/gallery.js']){
@@ -48,7 +48,8 @@ export async function buildSite() {
   for(const name of ['assets/css/gallery.css','assets/js/gallery.js','assets/img/favicon.svg','assets/img/profile.webp','assets/img/private-viewing-room.webp']) {
     await fs.mkdir(path.dirname(path.join(dist,name)),{recursive:true});await fs.copyFile(path.join(ROOT,name),path.join(dist,name));
   }
-  const urls=new Set([...photos.map(p=>p.image.url),...works.flatMap(w=>w.images.map(i=>i.url))]);
+  // The Photographs page was removed; only award-work previews are published.
+  const urls=new Set(works.flatMap(w=>w.images.map(i=>i.url)));
   for(const url of urls){await fs.mkdir(path.dirname(path.join(dist,url.slice(1))),{recursive:true});await fs.copyFile(path.join(ROOT,url.slice(1)),path.join(dist,url.slice(1)));}
   return {photos:photos.length,works:works.length,output:dist};
 }

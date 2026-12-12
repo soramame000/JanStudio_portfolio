@@ -16,8 +16,8 @@ export async function startPreview(root) {
     if (!["GET", "HEAD"].includes(req.method)) return finish(405);
     try {
       let pathname = decodeURIComponent(new URL(req.url, `http://${req.headers.host}`).pathname);
-      const legacy = { "/awards": "/works", "/contact": "/private-viewing", "/shop-info": "/legal", "/services": "/for-business", "/project": "/photographs" };
-      const redirect = legacy[pathname] || (pathname.startsWith("/awards/") ? pathname.replace("/awards/", "/works/") : pathname.startsWith("/project/") ? "/photographs" : null);
+      const legacy = { "/awards": "/works", "/contact": "/private-viewing", "/shop-info": "/legal", "/services": "/for-business", "/project": "/works", "/photographs": "/works" };
+      const redirect = legacy[pathname] || (pathname.startsWith("/awards/") ? pathname.replace("/awards/", "/works/") : pathname.startsWith("/project/") ? "/works" : null);
       if (redirect) { res.writeHead(301, { ...headers, Location: redirect }); return res.end(); }
       if (pathname === "/api/status" || pathname.startsWith("/api/editions/")) { res.writeHead(200, { ...headers, "Content-Type": "application/json" }); return res.end(JSON.stringify(pathname === "/api/status" ? { checkout: false, viewing: false } : { ready: false, limit: 5, artistProofs: 2, next: null })); }
       if (pathname === "/journal" || pathname.startsWith("/journal/")) { res.writeHead(302, { ...headers, Location: "/works" }); return res.end(); }
