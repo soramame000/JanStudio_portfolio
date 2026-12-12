@@ -89,6 +89,8 @@ function localizeData(value, language, translate, pageUrls, key = '') {
   if (key === 'inLanguage') return language.lang;
   // Names the artist is also known by stay as they are.
   if (key === 'alternateName') return value;
+  // The site, the studio and the artist are one entity each in every language.
+  if (key === '@id' && /#(website|organization|itsuki-serikawa)$/.test(value)) return value;
   if (value.startsWith(SITE_ORIGIN)) return localizeHref(value, language, pageUrls);
   return translate(value);
 }

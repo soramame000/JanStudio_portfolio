@@ -51,6 +51,10 @@ test('各ページは自分自身を正規URLとし、全言語のhreflangと切
     await check(`${l.lang}/works/conjure.html`, localUrl('/works/conjure', l), l.lang);
     await check(`${l.lang}/index.html`, localUrl('/', l), l.lang);
   }
+  const english = await fs.readFile(path.join(dist, 'en/works/conjure.html'), 'utf8');
+  assert.match(english, /"@id":"https:\/\/janstudio\.app\/about#itsuki-serikawa"/);
+  assert.match(english, /"@id":"https:\/\/janstudio\.app\/#website"/);
+  assert.match(english, /"@id":"https:\/\/janstudio\.app\/en\/works\/conjure#artwork"/);
   const sitemap = await fs.readFile(path.join(dist, 'sitemap.xml'), 'utf8');
   assert.match(sitemap, /<loc>https:\/\/janstudio\.app\/en\/works\/conjure<\/loc>/);
   assert.match(sitemap, /<xhtml:link rel="alternate" hreflang="en" href="https:\/\/janstudio\.app\/en\/"\/>/);
