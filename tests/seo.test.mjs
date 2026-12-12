@@ -44,8 +44,8 @@ test('写真以外のアプリ紹介ページを配信せず、旧URLはホー�
 test('各作品は固有URL・正確な受賞区分を持ち、準備中の仕様・価格をOfferやInStockとして偽らない',async()=>{
  const {collection}=await readCatalog(),shop=await readShop();
  for(const w of collection.works.filter(w=>w.published)){const seo=artworkSeo(w,shop),data=artworkStructuredData(w,shop),art=data['@graph'].find(v=>v['@type']==='VisualArtwork');assert.ok(seo.title.startsWith(w.title));assert.equal(art.url,'https://janstudio.app/works/'+w.id);assert.equal(art.award.length,w.awards.length);assert.ok(!JSON.stringify(data).includes('"Offer"'));assert.ok(!JSON.stringify(data).includes('InStock'));for(const award of w.awards.filter(a=>a.sourceType==='site'||a.sourceType==='gallery'))assert.ok(!art.sameAs.includes(award.sourceUrl));}
- assert.doesNotMatch(artworkSeo(collection.works[0],shop).description,/[0-9]円/);assert.match(artworkSeo(collection.works[0],shop).description,/合計10部＋AP2部/);
- const edit=structuredClone(shop);edit.edition.limit=6;assert.match(artworkSeo(collection.works[0],edit).description,/合計6部/);
+ assert.doesNotMatch(artworkSeo(collection.works[0],shop).description,/[0-9]円/);assert.doesNotMatch(artworkSeo(collection.works[0],shop).description,/[0-9]部/);
+ const edit=structuredClone(shop);edit.edition.limit=6;assert.doesNotMatch(artworkSeo(collection.works[0],edit).description,/[0-9]部/);
 });
 test('静的HTMLに7セクション・日英本文を出し、価格を表示せず、SNS・未確定の品質保証を表示しない',async()=>{
  const html=await fs.readFile(new URL('../dist/works/conjure.html',import.meta.url),'utf8');assert.match(html,/canonical" href="https:\/\/janstudio.app\/works\/conjure/);assert.match(html,/robots" content="index,follow/);assert.doesNotMatch(html,/¥|[0-9]円|98,000|135,000|180,000/);assert.match(html,/個別にご相談/);assert.match(html,/作家サイン・作品証明書（COA）付き/);assert.match(html,/作品の背景/);assert.match(html,/lang="en"/);assert.equal((html.match(/<section class="gallery-section/g)||[]).length,6);assert.match(html,/<section class="artwork-hero"/);assert.ok(!/Hahnem|100年以上|ミュージアムアクリル|2〜3週間|100%無償|Instagram|twitter:|SNS/.test(html));assert.doesNotMatch(html,/data-acquire[ >=]|data-acquisition=/);assert.match(html,/fieldset disabled/);

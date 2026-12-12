@@ -113,7 +113,7 @@ export function sitemapXml(pages) {
 export function artworkSeo(work, shop) {
   const signed = work.sale?.signed && work.sale?.certificate;
   const title = `${work.title}｜国際写真賞受賞・${signed ? "サイン付き限定" : "額装"}プリント`;
-  const print = `紙・額装版：全サイズ合計${shop.edition.limit}部＋AP${shop.edition.artistProofs}部の限定エディション。価格は個別にご相談ください。${shop.status === "draft" ? "制作仕様を準備中。" : "制作仕様と受賞歴をご覧いただけます。"}`;
+  const print = `紙・額装版の限定エディション。価格・限定数は個別にご相談ください。${shop.status === "draft" ? "制作仕様を準備中。" : "制作仕様と受賞歴をご覧いただけます。"}`;
   return { title, description: `${work.description} 写真作家・糴川樹（Itsuki Serikawa）の国際写真賞受賞作品。${print}${signed ? "サイン・作品証明書（COA）付き。" : ""}作品の背景・受賞歴・販売準備状況をご案内します。` };
 }
 
@@ -124,7 +124,7 @@ export function artworkStructuredData(work, shop) {
     { "@type": "WebPage", "@id": url, url, name: artworkSeo(work, shop).title, description: artworkSeo(work, shop).description, inLanguage: "ja", mainEntity: { "@id": `${url}#artwork` }, breadcrumb: { "@id": `${url}#breadcrumb` } },
     { "@type": "VisualArtwork", "@id": `${url}#artwork`, name: work.title, description: work.description, url,
       image: work.images.map((image, index) => imageData(image, `${work.story?.imageAlt || work.description || work.title}${work.images.length > 1 ? `（${index + 1}/${work.images.length}）` : ""}`)),
-      artform: "Photograph", artEdition: `Paper edition of ${shop.edition.limit} (+ ${shop.edition.artistProofs} AP), shared across sizes`, creator: { "@id": ARTIST_ID },
+      artform: "Photograph", creator: { "@id": ARTIST_ID },
       award: work.awards.map(a => `${a.name} ${a.year} — ${a.category} / ${a.rank}`),
       sameAs: [...new Set(work.awards.filter(a => (!a.sourceType || a.sourceType === "work") && a.sourceUrl).map(a => a.sourceUrl))] },
     { "@type": "BreadcrumbList", "@id": `${url}#breadcrumb`, itemListElement: [

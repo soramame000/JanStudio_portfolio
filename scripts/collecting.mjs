@@ -15,8 +15,8 @@ export function collectingContent(shop) {
   const tiers = shop.edition.tiers.map(tier => `<li><span>Edition #${tier.from}${tier.to === tier.from ? '' : `–${tier.to}`}/${limit}<small>全サイズ共通</small></span><strong>${yen(tier.amount)}</strong></li>`).join('');
   const sizes = shop.variants.map(variant => `<div><dt>${esc(variant.label.replace('・額装', ''))}</dt><dd>${variant.paperWidthMm} × ${variant.paperHeightMm} mm<small>用紙の寸法です。写真を載せる範囲・余白・額装外寸とは異なります。</small></dd></div>`).join('');
   const questions = [
-    [`限定${limit}部は、サイズごとの部数ですか？`, `いいえ。各作品の通常版は、すべての用紙サイズを合わせて${limit}部です。サイズを変えるたびに別の${limit}部を設ける設計ではありません。AP ${ap}部は作家保存用として区別します。`],
-    ['APとは何ですか？', `APはArtist Proof、作家保存版を示す表記です。JAN STUDIOでは通常版${limit}部とAP ${ap}部を分け、APを通常の受付枠には含めません。限定数を見る際は、通常版とAPの両方をご確認ください。`],
+    ['限定数は決まっていますか？', '限定数は検討中です。確定後にご案内します。ご検討中の作品があれば、Private Viewing &amp; Wall Previewからお知らせください。'],
+    ['APとは何ですか？', 'APはArtist Proof、作家保存版を示す表記です。通常版とは区別して扱います。'],
     ['価格はどこで確認できますか？', '価格は公開していません。作品・サイズ・額装のご希望を伺ったうえで、個別にご案内します。Private Viewing &amp; Wall Previewからご相談ください。'],
     ['作家サインと作品証明書は付属しますか？', 'Conjureは作家サイン・作品証明書（COA）の付属が確定しています。他の作品は、それぞれの作品ページで内容をご確認ください。証明書の意匠、刻印、その他の同梱品を共通の確定仕様としてご案内する段階ではありません。'],
     ['用紙サイズが、そのまま額装後の大きさになりますか？', `なりません。額装後の外寸は、用紙に加えてマットやフレームの幅によって変わります。額装外寸は${confirmedOr(shop.specification.dimensions, '選定中です')}。壁面を測る際は、用紙寸法だけで設置できるかを判断せず、完成品の外寸と重量をご確認ください。`],
@@ -27,7 +27,7 @@ export function collectingContent(shop) {
 
   return `<div class="collecting-guide">
 <p class="section-intro">ファインアート写真を迎えるときは、作品そのものへの関心と、実際に飾る場所の両方から考えてみてください。このガイドでは、JAN STUDIOの限定エディション、サイズ、サインと作品証明書、制作・配送条件の見方をご案内します。</p>
-<nav class="guide-toc" aria-label="コレクションガイドの目次"><a class="text-link" href="#choose-a-work">作品を選ぶ</a> <a class="text-link" href="#edition-and-price">限定数</a> <a class="text-link" href="#print-and-frame-size">サイズ</a> <a class="text-link" href="#before-acquisition">制作・配送</a> <a class="text-link" href="#art-in-your-space">空間との関係</a> <a class="text-link" href="#collecting-questions">よくあるご質問</a></nav>
+<nav class="guide-toc" aria-label="コレクションガイドの目次"><a class="text-link" href="#choose-a-work">作品を選ぶ</a> <a class="text-link" href="#edition-and-price">エディション</a> <a class="text-link" href="#print-and-frame-size">サイズ</a> <a class="text-link" href="#before-acquisition">制作・配送</a> <a class="text-link" href="#art-in-your-space">空間との関係</a> <a class="text-link" href="#collecting-questions">よくあるご質問</a></nav>
 
 <section class="gallery-section" id="choose-a-work" aria-labelledby="choose-a-work-heading">
 ${sectionHeading('01', 'Choose a Work', '<span id="choose-a-work-heading">見つめ続けたい、一枚から。</span>')}
@@ -37,9 +37,8 @@ ${sectionHeading('01', 'Choose a Work', '<span id="choose-a-work-heading">見つ
 </section>
 
 <section class="gallery-section" id="edition-and-price" aria-labelledby="edition-and-price-heading">
-${sectionHeading('02', 'Edition', '<span id="edition-and-price-heading">限定数と、番号の見方。</span>')}
-<p class="section-intro">各作品の紙・額装版の通常版は全サイズ合計${limit}部、APは${ap}部です。通常版は用紙サイズをまたいで同じ限定枠を共有し、APは作家保存用として区別します。たとえばA4・A3・A3ノビのどれを選んでも、通常版の同じ${limit}部のなかから番号を割り当てる設計です。</p>
-<p class="body-note">ConjureとA Brief Reignには、メタルグラフ／アクリルグラフで制作した別仕様版の販売実績が各1部あります（記載番号 1/5）。既販売の別仕様版は販売時の限定数・番号を維持し、今回の紙・額装版の限定枠とは別に管理します。</p>
+${sectionHeading('02', 'Edition', '<span id="edition-and-price-heading">エディションについて。</span>')}
+<p class="section-intro">JAN STUDIOの紙・額装版は限定エディションとして制作します。限定数は検討中です。確定後にご案内します。</p>
 <p class="body-note">価格は作品ごとに個別にご相談のうえご案内します。組写真はセット全体を一つのエディションとして扱い、同じ写真を含む単作品版との関係を明記します。</p>
 </section>
 

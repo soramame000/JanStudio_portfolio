@@ -1,67 +1,67 @@
 {
   "/": {
-    "hash": "76e5f43a387d78e1a75134a623d239a26c43e2968d0e6596652041dbeaa497af",
-    "lastmod": "2026-12-12T07:30:07.278Z"
+    "hash": "6f03c3661b6caf4ab38248c2519a669d589b057fe0efcd94e6c1cc45309ee808",
+    "lastmod": "2026-12-12T07:36:37.655Z"
   },
   "/works": {
-    "hash": "b306b1e0c20b04a05a276c064852dc8f6f4727dcc0f7c8e2f8ce9206341b2539",
-    "lastmod": "2026-12-12T07:27:50.183Z"
+    "hash": "25e172f10b2420decd817bce472f2945c5d48ab94b07d976ba15f09daa520a83",
+    "lastmod": "2026-12-12T07:36:37.655Z"
   },
   "/works/conjure": {
-    "hash": "7ee1e8e6ef285a0b980a6de1227ce3aebc43fe6d7b1f8831fdc924662737898f",
-    "lastmod": "2026-12-12T07:30:17.851Z"
+    "hash": "42d39093854394269459cde0bd229dc387e3b73303f05881ace11fe555eda90c",
+    "lastmod": "2026-12-12T07:36:37.655Z"
   },
   "/works/safekeeping": {
-    "hash": "a92703da78136240c6053598b168064dbd303427b82921289b925b8e9bab07c9",
-    "lastmod": "2026-12-12T07:30:17.851Z"
+    "hash": "3f17fa77d613bc5a824273560910fdfa9977203138f7e4ed3715a08bbf54d5f8",
+    "lastmod": "2026-12-12T07:36:37.655Z"
   },
   "/works/attendance": {
-    "hash": "976b55fc2a42df33d072621f6f33535403c97426f53a5b06ef2fe7047616570c",
-    "lastmod": "2026-12-12T07:30:17.851Z"
+    "hash": "6388feb8a8fdd416b9a4a33abf4277ad89093278f7e36c92ff35b0a622b70354",
+    "lastmod": "2026-12-12T07:36:37.655Z"
   },
   "/works/abdication": {
-    "hash": "9633d9d099e4a6971066f15b7d347c89e09496967250afde7a356c86165784b8",
-    "lastmod": "2026-12-12T07:30:17.851Z"
+    "hash": "59731e1732f3f67075a5936d87f72ed2ab7a5a31c2466ddf6ab68d310f581dbf",
+    "lastmod": "2026-12-12T07:36:37.655Z"
   },
   "/works/coronation": {
-    "hash": "4d11c1ff718725843dcadd73442b0841bf60aefe395b8440057405c93a15ded0",
-    "lastmod": "2026-12-12T07:30:17.851Z"
+    "hash": "a52430923406217343d8607f9f76f9cffb32c7d5e919f1a54fe850f24c468130",
+    "lastmod": "2026-12-12T07:36:37.655Z"
   },
   "/works/a-brief-reign": {
-    "hash": "ea817e801318df07dd2c8e27bfb7fb22ef8951226c0b8e00665f322f2b70f7a4",
-    "lastmod": "2026-12-12T07:30:17.851Z"
+    "hash": "c0c8dd0c8110e4c4c2e84812c1dcdb59a4f3742ed088d8df0e34dc83eec7d994",
+    "lastmod": "2026-12-12T07:36:37.655Z"
   },
   "/works/two-ways-of-being-home": {
-    "hash": "12a70abae78b68fe828981de03674194dfb7acbecc026131fd89e0e5b51926dc",
-    "lastmod": "2026-12-12T07:30:17.851Z"
+    "hash": "77c786f2f5de0223ba2325fa4dd77e6778814cd44a98e65b11583f0903c5a6d0",
+    "lastmod": "2026-12-12T07:36:37.655Z"
   },
   "/works/holding-the-line": {
-    "hash": "1121a7b7b3570fb3a0617c8e2f18940528bfcf6ddab818cadacd664b6c080dee",
-    "lastmod": "2026-12-12T07:30:17.851Z"
+    "hash": "5c31d33383d0bf686fd067e5170789aa4087236e75ff5eead477d6dd24fd19d4",
+    "lastmod": "2026-12-12T07:36:37.655Z"
   },
   "/works/she-is-still-here": {
-    "hash": "2216bf5f849da0f1c6af2bd316a940d7ed500f793f7589d0ed94727addcbeed6",
-    "lastmod": "2026-12-12T07:30:17.851Z"
+    "hash": "49f62852de043e8e3e88a36d59363a8a99228162ae86953ab9579fbec8a2a055",
+    "lastmod": "2026-12-12T07:36:37.655Z"
   },
   "/works/six-seconds-in-the-third-division": {
-    "hash": "98dfdcbf8992d0976c87e2e433c0d7cf94b6a0c67cb777826112eb885dfa64c7",
-    "lastmod": "2026-12-12T07:30:17.851Z"
+    "hash": "b5e59b6e2d6e23990e376846e6070bc281c483c0f3c75a1798c6602a0148e77f",
+    "lastmod": "2026-12-12T07:36:37.655Z"
   },
   "/works/the-one-handed-selector": {
-    "hash": "9fa034febc2351df6e1e53753304e07f7afab3109fb7a96c8dde3b9295f7238f",
-    "lastmod": "2026-12-12T07:30:17.851Z"
+    "hash": "1b5c5c020eea7c8a8ead87536a0574b2a01912eec8e347b44c34044d70454b4f",
+    "lastmod": "2026-12-12T07:36:37.655Z"
   },
   "/works/box-seats": {
-    "hash": "adbcf43ef4c69cd1c6d8f3f42bcf8a102368648ee7dbf558907de654b1b9dbcf",
-    "lastmod": "2026-12-12T07:30:17.851Z"
+    "hash": "d90f669aed38882f006f9d1ca5c09886f2a754e60e472a499c12f7c724cfaa59",
+    "lastmod": "2026-12-12T07:36:37.655Z"
   },
   "/works/addressed": {
-    "hash": "e11a254f822f4f628951ab6f96544ba433f343a22ad2ca11dc61f12db10e0b4a",
-    "lastmod": "2026-12-12T07:30:17.851Z"
+    "hash": "1ca665918850c8f93666023f84adc89a64b4eb813abf6019f18a4f420cbfae2d",
+    "lastmod": "2026-12-12T07:36:37.655Z"
   },
   "/works/her-own-timing": {
-    "hash": "7392c06e02da7112d9963408c709afa4b8a678e5e875238a3e892d92b519bd3e",
-    "lastmod": "2026-12-12T07:30:17.851Z"
+    "hash": "3c43a571c3576d112e1f0e25b9d0a8a79b450d5d8b3b7a996a1a838f3d50abe2",
+    "lastmod": "2026-12-12T07:36:37.655Z"
   },
   "/works/after-the-rite": {
     "hash": "97eb410ad4e3f63afbff08681253abcab6827b60582da9b2c552c745009b2dd7",
@@ -76,12 +76,12 @@
     "lastmod": "2026-12-12T07:13:25.962Z"
   },
   "/collecting": {
-    "hash": "11e35598abe9726d652f9a2fea91e8a492aa007a18070bfe370a899d63193f72",
-    "lastmod": "2026-12-12T07:30:07.278Z"
+    "hash": "7822efdcebf588037467d7cf06d70166b70df08de53f1f7f4c6cf24023b6c16b",
+    "lastmod": "2026-12-12T07:36:37.655Z"
   },
   "/craftsmanship": {
-    "hash": "796a746651846df72a385ff290e8ef234a127c003a9ac47055cf5c25d05e8378",
-    "lastmod": "2026-12-12T07:30:07.278Z"
+    "hash": "a724093f9357783d143b60f22bc08ca59a625f038f49ee20af42758cc85389bb",
+    "lastmod": "2026-12-12T07:36:37.655Z"
   },
   "/for-business": {
     "hash": "10841a80fb7c31e4a2f2a5fb4c8abe7be2d155034d10b0b0a3732a6a2f77d9ff",
@@ -92,7 +92,7 @@
     "lastmod": "2026-12-12T07:27:50.183Z"
   },
   "/legal": {
-    "hash": "eedffa969a7abdc2d8235e0c84dde9ab0b5e00f19e5ed3f0b765065eeb28e31d",
-    "lastmod": "2026-12-12T07:30:07.278Z"
+    "hash": "ceead98d32310fd80905d3dc4dcb3b9c9592c35d64fdb85bad0c9506f76e4294",
+    "lastmod": "2026-12-12T07:36:37.655Z"
   }
 }
