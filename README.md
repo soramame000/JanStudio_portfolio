@@ -1,115 +1,61 @@
-# JAN STUDIO サイト
+# JAN STUDIO — Private Gallery
 
-`Itsuki Serikawa / JAN STUDIO` の公式サイトです。
-静的な HTML/CSS/JavaScript とヘッドレス CMS（microCMS）を組み合わせています。
-公開URL: https://janstudio.app
+写真作家・糴川 樹 / Itsuki Serikawaの、国際写真賞受賞作品と限定ファインアートプリントを展示するサイトです。公開先は https://janstudio.app 、既存のCloudflare Pagesプロジェクトは `janstudio-portfolio` です。
 
-## ディレクトリ構成
+Node.jsによる静的生成とCloudflare Pages Functionsを使います。公開にPHPや外部CMSは必要ありません。運営の詳細・決済の有効化条件は [エディション運営ガイド](docs/edition-operations.md) を正本としてください。
 
-- `index.html` トップページ
-- `works.html` 撮影実績ギャラリー
-- `project.html` 撮影案件詳細（Case Study）ページ
-- `about.html` プロフィール
-- `services.html` 料金・サービス
-- `journal.html` ジャーナル（記事一覧・詳細）
-- `contact.html` お問い合わせ
-- `404.html` Not Found ページ
-- `palmares.html` / `palmares/` Mac アプリ「Palmarès」の製品ページ・プライバシーポリシー・サポート（`/palmares`, `/palmares/privacy`, `/palmares/support`）。連絡先は contact@janstudio.app、解析タグは入れない
-- `assets/css/` スタイル
-- `assets/js/` JavaScript ロジック
-  - `config.js` CMSプロキシのURL等の設定
-  - `api.js` 共通ユーティリティ（CMS取得・HTMLエスケープ・フローティングCTA）
-  - `components.js` ヘッダー/フッターのWeb Components
-- `api-proxy/` Cloudflare Worker。microCMS のAPIキーを隠蔽するプロキシ
-- `functions/` Cloudflare Pages Functions。Journal / Project 詳細のSSRと動的 sitemap
-- `_routes.json` Pages Functions を動かすルートの限定設定
-- `robots.txt` 検索・AIクローラー向けクロール設定
-- `llms.txt` AIエージェント向けの補助的なサイト案内（Googleのランキング用途ではありません）
-- `uploader-app/` 公開サイトと分離したアップロード専用アプリ（ローカル専用）
-- `docs_cms_schema.md` CMS のスキーマ定義メモ
-- `content_questionnaire.md` 事実情報ヒアリングシート
-- `content_fact_inventory.md` 現在文面の確認台帳
-- `content_policy.md` 事実運用ポリシー
-- `photo_management_guide.md` 写真管理ガイド
-- `implementation_map.md` 反映対象マップ
-- `verification_checklist.md` 公開前チェックリスト
+## 作品と販売準備
 
-## 開発方法
+- `content/collection.json`：作品、画像、公式受賞歴、ステートメント、サイン・COAの確認状況。
+- `content/gallery.json`：写真展示の公開・非公開台帳。
+- `content/shop.json`：販売状態、サイズ、通常版・AP、段階価格、制作・配送条件。
+- 通常版は各作品の全サイズ合計5部＋作家保存AP2部。#1–2は98,000円、#3–4は135,000円、#5は180,000円。税込・額装込み予定、送料未確定。
+- Conjureのサイン・作品証明書は確定。用紙・額装外寸・納期・破損対応・インボイス等は確認前に確定表示しません。
+- 現在は販売開始前。決済と壁面画像アップロードは、接続と提供条件が整うまで無効です。作品の相談は受信可能な `contact@janstudio.app` へ。
 
-固定ページだけを確認する場合は簡易サーバーでも動作します。拡張子なしURLとPages Functionsを含めて本番相当で確認する場合はWranglerを使用してください。
+2026-12-12、所有者の指示により、価格と購入欄の表示をやめ、全作品を個別相談にしました。作品ページ・Collecting・Craftsmanship・Legal・llms.txt・検索用の説明文に金額を出しません。`content/shop.json` の段階価格や決済まわりの設定・コードは残していますが、公開ページには表示されません。受賞作は14作品・受賞歴27件です。
 
-例 (Python 3):
+## 公開ページ
 
-```bash
-cd ポートフォリオサイト
-python -m http.server 8000
+`/`、`/works`、各 `/works/{id}`、`/works/after-the-rite`、`/collecting`、`/craftsmanship`、`/for-business`、`/about`、`/photographs`、`/private-viewing`、`/legal`。
+
+作品一覧から各作品の独立URLへ進めます。`/collecting` は限定数・AP・用紙サイズ・サイン・COA・価格・配送条件を説明する常設ガイドです。JournalとSNSの運用を前提にしません。旧 `/awards/:slug` は `/works/:slug` へ301、旧Journalは `/works` へ302です。
+
+2026-12-12、写真家としての活動に絞るため、Apps一覧・JAN Monitor・PULSEDECK Studioの紹介ページを公開対象から外しました。旧 `/apps` と `/apps/*` はホームへ301です。生成元・素材・テストは `archive/apps-removed-2026-12-12/` に退避してあり、ビルド・配信には含まれません。
+
+## 編集・ビルド・公開
+
+Node.js 22.13以降を使います。
+
+```sh
+npm run studio
+npm run build
+npm test
 ```
 
-ブラウザで `http://localhost:8000/` を開きます。
+Mac管理アプリは `build/JAN STUDIO 管理.app`。保存すると公開用ファイルを生成します。管理アプリ起動中に生成コードを変更した場合、未保存の編集がないことを確かめてクリーン再起動し、古いモジュールによる再生成を防いでください。
 
-Cloudflare Pages相当の確認:
+共通ヘッダー／フッターは `scripts/render-gallery.mjs`、生成と配信素材の許可リストは `scripts/build-site.mjs` で管理します。生成済みのHTMLや `dist/` を直接編集せず、生成元を更新して `npm run build` を実行してください。
 
-```bash
-api-proxy/node_modules/.bin/wrangler pages dev . --port 8790
+公開するのは生成された `dist` のみです。元画像・台帳・管理ツール・資格情報を含むリポジトリルートを公開しないでください。Functionsはルートの `functions/` からコンパイルします。
+
+```sh
+api-proxy/node_modules/.bin/wrangler pages deploy dist --project-name janstudio-portfolio --branch main --commit-dirty=true
 ```
 
-## CMS とAPIプロキシ
+公開は決済受付開始と別の操作です。Stripe・D1・非公開R2・保存期限Workerの手順は運営ガイドを参照してください。旧Payment Links作成コマンドは使いません。既存の `api-proxy/` と `uploader-app/` は別の旧機能として扱い、公開フォルダに混ぜません。
 
-フロントエンドは microCMS に直接アクセスせず、`api-proxy/`（Cloudflare Worker）を経由します。
-APIキーは Worker の環境変数（`CMS_BASE_URL` / `CMS_API_KEY`）にのみ保存し、フロントには置きません。
+## SEO・検索
 
-- 接続先は `assets/js/config.js` の `CMS_BASE_URL` で設定します（Worker の `/api` を指す）。
-- Worker は `photos` / `blogPosts` / `projects` / `siteSettings` のみ許可し、
-  `photos` 一覧には `publishStatus=public` のフィルタを強制適用します（下書きの漏えい防止）。
-- スキーマは `docs_cms_schema.md` を参照してください。
+- 作品・作家・ブランドの識別子を共通JSON-LDで統一。SSG本文、固有title/description、canonical、公式受賞リンクを出します。
+- 画像の作者・著作権情報と、公開プレビューのみの画像サイトマップを出します。未確定の画像ライセンスや販売Offerを追加しません。
+- `/sitemap.xml` の静的版とFunction版は同じ生成XMLを使います。公開正規URLのみを掲載し、API・受取ページ・非公開写真は含めません。
+- Google Search Consoleには `https://janstudio.app/sitemap.xml` を登録します。ホーム・Conjure・Works・Artistの登録状況を確認し、実測クエリと表示・クリックを見て改善します。検索コマンドの0件表示だけで未登録とは判定しません。
+- `robots.txt` はGooglebot / Google-ExtendedにGeminiの参照・学習を許可。他の学習用クローラーの拒否とCloudflareのBot Preference Syncは維持します。Googleは同じクローラーのグループを統合し、同じパス長ではAllowを優先します。API・受取ページの長いDisallowは有効です。
+- `llms.txt` は公開情報の案内で、Googleの順位を上げる専用設定ではありません。順位・引用・販売数・インデックス反映時期は保証しません。
 
-Worker のデプロイ:
+販売前でも作品別のメール相談導線を用意します。メールリンクの操作では本文を用意するだけで、自動送信やエディション確保は行いません。オンラインフォームはAPIが受付可能と返したときだけ表示します。
 
-```bash
-cd api-proxy
-npx wrangler deploy
-```
+## 検証
 
-### 写真アップロード運用（ローカル専用）
-
-画像アップロードと `photos` 登録は `uploader-app/` を使用します。
-公開サイトとは分離し、ローカル環境でのみ運用してください。
-
-## フォーム送信設定
-
-`contact.html` のフォームは formsubmit.co を利用しています（`action` 属性で設定）。
-送信後は `/contact?success=true` にリダイレクトされ、完了メッセージが表示されます。
-スパム対策としてハニーポット（`_honey`）を設置しています。
-
-## 画像について
-
-ページ内のローカル画像は WebP（`assets/img/*.webp`）を使用しています。
-OGP 用には互換性のため JPG 版（`assets/img/*.jpg`)を残しています。
-新しい画像を追加する場合は `cwebp -q 78 input.jpg -o output.webp` で変換してください。
-
-## デプロイ
-
-固定ページだけなら一般的な静的ホスティングでも公開できます。Journal / Project の検索向けサーバー描画と動的 sitemap を含む完全な構成はCloudflare Pagesを前提とします。
-
-### Cloudflare ドメインで公開する場合
-
-1. Cloudflare Pages でこのプロジェクトを接続
-2. Build command は空欄（Pages Functions は自動コンパイル）
-3. Output directory は `/`（リポジトリルート）
-4. Custom Domain に保有ドメインを設定
-5. DNSが有効化されるまで待ち、HTTPS有効化を確認
-
-注意:
-- `uploader-app/.env` / `api-proxy/.dev.vars` は絶対に公開しない
-- `uploader-app` はローカル専用運用を維持（本体サイトに統合しない）
-
-## SEO / AI検索
-
-- canonical・内部リンク・sitemap はCloudflare Pagesの最終URL（`/works` など拡張子なし）に統一しています。
-- 固定ページはページ固有の title / description / OGP / Twitter Card / JSON-LD を持ちます。
-- `/journal/:id` と `/project/:id` はPages FunctionsがCMSデータをサーバー描画し、固有のcanonical、本文、画像、`BlogPosting` / `CreativeWork` 構造化データを返します。
-- `/sitemap.xml` は固定ページに加えて、公開済みのJournal / Project詳細URLをCMSから動的生成します。CMSが未作成・空でも固定ページのsitemapを返します。
-- `robots.txt` はGoogle等に加え、OAI-SearchBot、ChatGPT-User、Claude-SearchBot、Claude-User、PerplexityBotを許可しています。Cloudflare管理ルールでは学習用のGPTBot / ClaudeBotを遮断し、検索・ユーザー起点の参照だけを許可します。
-- Google Searchでは `llms.txt` はランキング要因ではありません。AI検索の主対策は、クロール可能なHTML、明確な事業・著者情報、一次情報、最終URLの統一です。
-
-公開後はGoogle Search Consoleで `https://janstudio.app/sitemap.xml` を送信し、主要6ページのURL検査を行ってください。
+`tests/` はエディション台帳の競合、Stripe署名・入金・再送、非公開壁面画像、管理アプリの分離、構造化データ、画像サイトマップなどを検証します。画像は展示用縮小版のみ。右クリックやドラッグは抑止しますが、公開画像の保存・スクリーンショットを完全に防ぐものではありません。

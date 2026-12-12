@@ -1,0 +1,233 @@
+.apps-introduction {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  align-items: end;
+  gap: 8%;
+  padding: 42px 0 70px;
+}
+
+.apps-introduction h1 {
+  margin-top: 8px;
+  font: 400 clamp(64px, 8vw, 112px)/1.1 var(--serif);
+}
+
+.apps-introduction h1 span {
+  display: block;
+  margin-top: 24px;
+  font: 400 clamp(21px, 2.2vw, 31px)/1.9 var(--jp);
+  letter-spacing: .04em;
+}
+
+.apps-introduction > p {
+  max-width: 420px;
+  color: #b8c3d4;
+  font-size: 13px;
+  line-height: 2.3;
+}
+
+.apps-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+  align-items: center;
+  gap: 8%;
+  padding: 64px 0;
+  border-top: 1px solid var(--line);
+}
+
+.apps-card:last-child {
+  padding-bottom: 0;
+}
+
+.apps-card-copy {
+  min-width: 0;
+}
+
+.apps-product-name {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-top: 23px;
+}
+
+.apps-icon {
+  flex: 0 0 48px;
+  width: 48px;
+  height: 48px;
+  border-radius: 10px;
+}
+
+.apps-card h2 {
+  font: 500 clamp(23px, 2.45vw, 36px)/1.4 var(--sans);
+  letter-spacing: .02em;
+}
+
+.apps-card-copy > h2 {
+  margin-top: 24px;
+}
+
+.apps-card h2 > span {
+  font-weight: 400;
+}
+
+.apps-tagline {
+  margin-top: 24px;
+  font: 400 clamp(22px, 2.3vw, 32px)/1.9 var(--jp);
+  letter-spacing: .02em;
+}
+
+.apps-description {
+  max-width: 490px;
+  margin-top: 20px;
+  color: #b8c3d4;
+  font-size: 13px;
+  line-height: 2.25;
+}
+
+.apps-card-facts {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 20px;
+  margin-top: 25px;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.apps-card-facts .apps-status {
+  color: var(--gold);
+}
+
+.apps-detail-link {
+  margin-top: 19px;
+}
+
+.apps-detail-link span {
+  margin-left: 22px;
+}
+
+.apps-card-visual {
+  display: block;
+  overflow: hidden;
+  border: 1px solid rgba(197, 168, 128, .14);
+  background: var(--surface);
+}
+
+.apps-card-visual img {
+  width: 100%;
+  height: auto;
+  transition: opacity .2s ease;
+}
+
+.apps-card-visual:hover img {
+  opacity: .85;
+}
+
+@media (min-width: 761px) and (max-width: 1050px) {
+  .apps-introduction {
+    gap: 5%;
+  }
+
+  .apps-card {
+    gap: 5%;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+
+  .apps-card .eyebrow {
+    font-size: 9px;
+    letter-spacing: .13em;
+  }
+
+  .apps-card h2 {
+    font-size: 24px;
+  }
+
+  .apps-tagline {
+    font-size: 24px;
+  }
+}
+
+@media (max-width: 760px) {
+  .apps-introduction {
+    grid-template-columns: 1fr;
+    gap: 25px;
+    padding: 20px 0 42px;
+  }
+
+  .apps-introduction h1 {
+    font-size: 72px;
+  }
+
+  .apps-introduction h1 span {
+    margin-top: 18px;
+    font-size: 22px;
+    letter-spacing: 0;
+  }
+
+  .apps-introduction > p {
+    font-size: 12px;
+  }
+
+  .apps-card {
+    grid-template-columns: 1fr;
+    gap: 28px;
+    padding: 36px 0 42px;
+  }
+
+  .apps-card-copy {
+    order: 1;
+  }
+
+  .apps-card .eyebrow {
+    font-size: 9px;
+    letter-spacing: .12em;
+  }
+
+  .apps-product-name {
+    gap: 14px;
+    margin-top: 18px;
+  }
+
+  .apps-icon {
+    flex-basis: 42px;
+    width: 42px;
+    height: 42px;
+  }
+
+  .apps-card h2 {
+    font-size: 25px;
+  }
+
+  .apps-card-copy > h2 {
+    margin-top: 18px;
+  }
+
+  .apps-tagline {
+    margin-top: 18px;
+    font-size: 24px;
+  }
+
+  .apps-description {
+    margin-top: 15px;
+    font-size: 12px;
+  }
+
+  .apps-card-facts {
+    display: block;
+    margin-top: 18px;
+    line-height: 2;
+  }
+
+  .apps-detail-link {
+    font-size: 11px;
+  }
+
+  .apps-detail-link span {
+    margin-left: 14px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .apps-card-visual img {
+    transition: none;
+  }
+}

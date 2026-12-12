@@ -1,0 +1,345 @@
+{
+  "date": "2026-10-26",
+  "trigger": "Owner reports Gemini could read the website before the refresh, and failed after the first Gemini SEO advice was reflected.",
+  "evidenceScope": "Read-only comparison of archived public Pages deployment bodies. Deployment ages are relative display values, not exact timestamps. Account-level Cloudflare rules active on janstudio.app at those times are not reconstructed by these archive fetches.",
+  "robotsSnapshots": [
+    {
+      "deployment": "https://aeb70706.janstudio-portfolio.pages.dev",
+      "age": "5 hours ago",
+      "status": 200,
+      "sha": "683a052b5845",
+      "googleExtended": "allow-public",
+      "googleOther": "disallow-root",
+      "denyAllGroups": 1,
+      "contentSignal": true
+    },
+    {
+      "deployment": "https://8e17bb8a.janstudio-portfolio.pages.dev",
+      "age": "9 hours ago",
+      "status": 200,
+      "sha": "0bde869d47d8",
+      "googleExtended": "allow-public",
+      "googleOther": "disallow-root",
+      "denyAllGroups": 1,
+      "contentSignal": true
+    },
+    {
+      "deployment": "https://99d43bf2.janstudio-portfolio.pages.dev",
+      "age": "11 hours ago",
+      "status": 200,
+      "sha": "0bde869d47d8",
+      "googleExtended": "allow-public",
+      "googleOther": "disallow-root",
+      "denyAllGroups": 1,
+      "contentSignal": true
+    },
+    {
+      "deployment": "https://9749c968.janstudio-portfolio.pages.dev",
+      "age": "11 hours ago",
+      "status": 200,
+      "sha": "35d99f7cb062",
+      "googleExtended": "allow-public",
+      "googleOther": "disallow-root",
+      "denyAllGroups": 1,
+      "contentSignal": true
+    },
+    {
+      "deployment": "https://bee2a37d.janstudio-portfolio.pages.dev",
+      "age": "13 hours ago",
+      "status": 200,
+      "sha": "3944350a1008",
+      "googleExtended": "allow-public",
+      "googleOther": "allow-public",
+      "denyAllGroups": 0,
+      "contentSignal": false
+    },
+    {
+      "deployment": "https://e8e9d396.janstudio-portfolio.pages.dev",
+      "age": "13 hours ago",
+      "status": 200,
+      "sha": "3944350a1008",
+      "googleExtended": "allow-public",
+      "googleOther": "allow-public",
+      "denyAllGroups": 0,
+      "contentSignal": false
+    },
+    {
+      "deployment": "https://11c18c0e.janstudio-portfolio.pages.dev",
+      "age": "13 hours ago",
+      "status": 200,
+      "sha": "3944350a1008",
+      "googleExtended": "allow-public",
+      "googleOther": "allow-public",
+      "denyAllGroups": 0,
+      "contentSignal": false
+    },
+    {
+      "deployment": "https://1cd88b35.janstudio-portfolio.pages.dev",
+      "age": "13 hours ago",
+      "status": 200,
+      "sha": "3944350a1008",
+      "googleExtended": "allow-public",
+      "googleOther": "allow-public",
+      "denyAllGroups": 0,
+      "contentSignal": false
+    },
+    {
+      "deployment": "https://2d9694cd.janstudio-portfolio.pages.dev",
+      "age": "13 hours ago",
+      "status": 200,
+      "sha": "3944350a1008",
+      "googleExtended": "allow-public",
+      "googleOther": "allow-public",
+      "denyAllGroups": 0,
+      "contentSignal": false
+    },
+    {
+      "deployment": "https://d18525c4.janstudio-portfolio.pages.dev",
+      "age": "13 hours ago",
+      "status": 200,
+      "sha": "3944350a1008",
+      "googleExtended": "allow-public",
+      "googleOther": "allow-public",
+      "denyAllGroups": 0,
+      "contentSignal": false
+    },
+    {
+      "deployment": "https://93352ef8.janstudio-portfolio.pages.dev",
+      "age": "14 hours ago",
+      "status": 200,
+      "sha": "a72f078fd1d6",
+      "googleExtended": "allow-public",
+      "googleOther": "allow-public",
+      "denyAllGroups": 0,
+      "contentSignal": false
+    },
+    {
+      "deployment": "https://e60eb576.janstudio-portfolio.pages.dev",
+      "age": "14 hours ago",
+      "status": 200,
+      "sha": "a72f078fd1d6",
+      "googleExtended": "allow-public",
+      "googleOther": "allow-public",
+      "denyAllGroups": 0,
+      "contentSignal": false
+    },
+    {
+      "deployment": "https://d4563357.janstudio-portfolio.pages.dev",
+      "age": "14 hours ago",
+      "status": 200,
+      "sha": "a72f078fd1d6",
+      "googleExtended": "allow-public",
+      "googleOther": "allow-public",
+      "denyAllGroups": 0,
+      "contentSignal": false
+    },
+    {
+      "deployment": "https://12885d35.janstudio-portfolio.pages.dev",
+      "age": "14 hours ago",
+      "status": 200,
+      "sha": "a72f078fd1d6",
+      "googleExtended": "allow-public",
+      "googleOther": "allow-public",
+      "denyAllGroups": 0,
+      "contentSignal": false
+    },
+    {
+      "deployment": "https://02bb40e0.janstudio-portfolio.pages.dev",
+      "age": "14 hours ago",
+      "status": 200,
+      "sha": "a72f078fd1d6",
+      "googleExtended": "allow-public",
+      "googleOther": "allow-public",
+      "denyAllGroups": 0,
+      "contentSignal": false
+    },
+    {
+      "deployment": "https://bdf3bef0.janstudio-portfolio.pages.dev",
+      "age": "1 month ago",
+      "status": 200,
+      "sha": "a72f078fd1d6",
+      "googleExtended": "allow-public",
+      "googleOther": "allow-public",
+      "denyAllGroups": 0,
+      "contentSignal": false
+    }
+  ],
+  "pageSnapshots": [
+    {
+      "deployment": "https://9749c968.janstudio-portfolio.pages.dev",
+      "age": "11 hours ago",
+      "/": {
+        "status": 200,
+        "title": "国際写真賞受賞 ファインアートフォト・限定エディション | JAN STUDIO",
+        "metaRobots": "index,follow,max-image-preview:large",
+        "canonical": "https://janstudio.app/",
+        "price98000": false,
+        "finalPath": "/",
+        "bytes": 7948
+      },
+      "/works/conjure": {
+        "status": 200,
+        "title": "Conjure｜国際写真賞受賞・サイン付き限定プリント | JAN STUDIO",
+        "metaRobots": "index,follow,max-image-preview:large",
+        "canonical": "https://janstudio.app/works/conjure",
+        "price98000": true,
+        "finalPath": "/works/conjure",
+        "bytes": 29798
+      },
+      "/awards/conjure": {
+        "status": 200,
+        "title": "Conjure｜国際写真賞受賞・サイン付き限定プリント | JAN STUDIO",
+        "metaRobots": "index,follow,max-image-preview:large",
+        "canonical": "https://janstudio.app/works/conjure",
+        "price98000": true,
+        "finalPath": "/works/conjure",
+        "bytes": 29798
+      }
+    },
+    {
+      "deployment": "https://bee2a37d.janstudio-portfolio.pages.dev",
+      "age": "13 hours ago",
+      "/": {
+        "status": 200,
+        "title": "国際写真賞受賞 ファインアートフォト・限定エディション | JAN STUDIO",
+        "metaRobots": "index,follow,max-image-preview:large",
+        "canonical": "https://janstudio.app/",
+        "price98000": false,
+        "finalPath": "/",
+        "bytes": 7948
+      },
+      "/works/conjure": {
+        "status": 200,
+        "title": "Conjure｜国際写真賞受賞・サイン付き限定プリント | JAN STUDIO",
+        "metaRobots": "index,follow,max-image-preview:large",
+        "canonical": "https://janstudio.app/works/conjure",
+        "price98000": true,
+        "finalPath": "/works/conjure",
+        "bytes": 29798
+      },
+      "/awards/conjure": {
+        "status": 200,
+        "title": "Conjure｜国際写真賞受賞・サイン付き限定プリント | JAN STUDIO",
+        "metaRobots": "index,follow,max-image-preview:large",
+        "canonical": "https://janstudio.app/works/conjure",
+        "price98000": true,
+        "finalPath": "/works/conjure",
+        "bytes": 29798
+      }
+    },
+    {
+      "deployment": "https://d18525c4.janstudio-portfolio.pages.dev",
+      "age": "13 hours ago",
+      "/": {
+        "status": 200,
+        "title": "国際写真賞受賞 ファインアートフォト・限定エディション | JAN STUDIO",
+        "metaRobots": "index,follow,max-image-preview:large",
+        "canonical": "https://janstudio.app/",
+        "price98000": false,
+        "finalPath": "/",
+        "bytes": 7947
+      },
+      "/works/conjure": {
+        "status": 200,
+        "title": "Conjure｜国際写真賞受賞・サイン付き限定プリント | JAN STUDIO",
+        "metaRobots": "index,follow,max-image-preview:large",
+        "canonical": "https://janstudio.app/works/conjure",
+        "price98000": true,
+        "finalPath": "/works/conjure",
+        "bytes": 29797
+      },
+      "/awards/conjure": {
+        "status": 200,
+        "title": "Conjure｜国際写真賞受賞・サイン付き限定プリント | JAN STUDIO",
+        "metaRobots": "index,follow,max-image-preview:large",
+        "canonical": "https://janstudio.app/works/conjure",
+        "price98000": true,
+        "finalPath": "/works/conjure",
+        "bytes": 29797
+      }
+    },
+    {
+      "deployment": "https://93352ef8.janstudio-portfolio.pages.dev",
+      "age": "14 hours ago",
+      "/": {
+        "status": 200,
+        "title": "JAN STUDIO | 糴川樹の写真作品",
+        "metaRobots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
+        "canonical": "https://janstudio.app/",
+        "price98000": false,
+        "finalPath": "/",
+        "bytes": 15613
+      },
+      "/works/conjure": {
+        "error": "HTTP Error 404: Not Found"
+      },
+      "/awards/conjure": {
+        "status": 200,
+        "title": "Conjure｜国際写真賞受賞・サイン付き限定プリント | JAN STUDIO",
+        "metaRobots": "index,follow,max-image-preview:standard",
+        "canonical": "https://janstudio.app/awards/conjure",
+        "price98000": false,
+        "finalPath": "/awards/conjure",
+        "bytes": 23112
+      }
+    },
+    {
+      "deployment": "https://02bb40e0.janstudio-portfolio.pages.dev",
+      "age": "14 hours ago",
+      "/": {
+        "status": 200,
+        "title": "JAN STUDIO | 糴川樹の写真作品",
+        "metaRobots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
+        "canonical": "https://janstudio.app/",
+        "price98000": false,
+        "finalPath": "/",
+        "bytes": 15516
+      },
+      "/works/conjure": {
+        "error": "HTTP Error 404: Not Found"
+      },
+      "/awards/conjure": {
+        "status": 200,
+        "title": "Conjure | JAN STUDIO",
+        "metaRobots": "index,follow,max-image-preview:standard",
+        "canonical": "https://janstudio.app/awards/conjure",
+        "price98000": false,
+        "finalPath": "/awards/conjure",
+        "bytes": 8318
+      }
+    },
+    {
+      "deployment": "https://bdf3bef0.janstudio-portfolio.pages.dev",
+      "age": "1 month ago",
+      "/": {
+        "status": 200,
+        "title": "関西のスポーツ・イベント撮影 | JAN STUDIO",
+        "metaRobots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
+        "canonical": "https://janstudio.app/",
+        "price98000": false,
+        "finalPath": "/",
+        "bytes": 17117
+      },
+      "/works/conjure": {
+        "error": "HTTP Error 404: Not Found"
+      },
+      "/awards/conjure": {
+        "error": "HTTP Error 404: Not Found"
+      }
+    }
+  ],
+  "observations": [
+    "Archived pre-refresh deployment bdf3bef0 and earliest refreshed deployment 02bb40e0 have the same permissive robots.txt body.",
+    "The 93352ef8 snapshot still serves Conjure at /awards/conjure with that canonical; /works/conjure is absent. Page contains index,follow metadata.",
+    "The d18525c4 and bee2a37d snapshots serve /works/conjure with that canonical and the 98000 JPY initial edition plan; /awards/conjure redirects to it. Their source robots.txt bodies have no root-denying group.",
+    "The later 9749c968 snapshot adds a grouped bot-denial list including GoogleOther, while allowing Google-Extended. Its home and Conjure HTML remain indexable.",
+    "Current body-level allow/deny configuration alone does not establish which policy was active on the custom domain during the first reported failure."
+  ],
+  "unresolved": [
+    "Exact successful original Gemini request and its source URLs have not been independently inspected.",
+    "Mapping the first Gemini advice to one specific deployment remains unconfirmed.",
+    "No failing normal-chat HTTP request has been tied to a website response or a specific blocker.",
+    "No causal claim is established for URL migration, later crawler restrictions or Google internal retrieval."
+  ],
+  "changesApplied": false
+}

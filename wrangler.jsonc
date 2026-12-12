@@ -1,0 +1,40 @@
+{
+  "$schema": "./api-proxy/node_modules/wrangler/config-schema.json",
+  "name": "janstudio-portfolio",
+  "pages_build_output_dir": "./dist",
+  "compatibility_date": "2026-02-19",
+  "vars": {
+    "ENVIRONMENT": "production",
+    "CHECKOUT_ENABLED": "false",
+    "VIEWING_ENABLED": "true",
+    "VIEWING_RETENTION_ENABLED": "true",
+    "BANK_TRANSFER_ENABLED": "false"
+  },
+  "d1_databases": [
+    {
+      "binding": "EDITION_DB",
+      "database_name": "janstudio-editions-production",
+      "database_id": "9c18e3cd-6181-4037-898a-fe735875fe05",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "r2_buckets": [
+    {
+      "binding": "VIEWING_IMAGES",
+      "bucket_name": "janstudio-private-viewings-production"
+    }
+  ],
+  "env": {
+    "preview": {
+      "vars": {
+        "ENVIRONMENT": "preview",
+        "CHECKOUT_ENABLED": "false",
+        "VIEWING_ENABLED": "false",
+        "VIEWING_RETENTION_ENABLED": "false",
+        "BANK_TRANSFER_ENABLED": "false"
+      },
+      "d1_databases": [],
+      "r2_buckets": []
+    }
+  }
+}

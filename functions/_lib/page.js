@@ -1,6 +1,6 @@
 export const SITE_URL = "https://janstudio.app";
 export const API_BASE = "https://api-proxy.nagori.workers.dev/api";
-export const DEFAULT_IMAGE = `${SITE_URL}/assets/img/hero-bg.jpg`;
+export const DEFAULT_IMAGE = `${SITE_URL}/assets/img/hero-bg.webp`;
 
 export function escapeHtml(value) {
   return String(value ?? "")
@@ -71,7 +71,7 @@ export function renderPage({
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#0a0a0b">
+  <meta name="theme-color" content="#080f15">
   <title>${safeTitle}</title>
   <meta name="description" content="${safeDescription}">
   <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
@@ -79,8 +79,8 @@ export function renderPage({
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Instrument+Serif:ital@0;1&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/css/reset.css?v=8">
-  <link rel="stylesheet" href="/assets/css/style.css?v=8">
+  <link rel="stylesheet" href="/assets/css/reset.css?v=9">
+  <link rel="stylesheet" href="/assets/css/style.css?v=14">
   <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
   <meta property="og:site_name" content="JAN STUDIO">
   <meta property="og:title" content="${safeTitle}">
@@ -95,7 +95,7 @@ export function renderPage({
   <meta name="twitter:description" content="${safeDescription}">
   <meta name="twitter:image" content="${safeImage}">
   <script type="application/ld+json">${structuredData}</script>
-  <script src="/assets/js/components.js?v=9" defer></script>
+  <script src="/assets/js/components.js?v=12" defer></script>
 </head>
 <body class="${escapeHtml(bodyClass)}">
   <site-header></site-header>
@@ -103,21 +103,22 @@ export function renderPage({
   <site-footer></site-footer>
   <a href="/contact?type=shoot" class="floating-cta" id="floating-cta">撮影を相談する</a>
   <script src="/assets/js/api.js?v=8"></script>
-  <script src="/assets/js/motion.js?v=8"></script>
+  <script src="/assets/js/motion.js?v=9"></script>
 </body>
 </html>`;
 }
 
 export function notFoundPage(message) {
-  return new Response(`<!DOCTYPE html><html lang="ja"><head><meta charset="UTF-8"><meta name="robots" content="noindex"><title>ページが見つかりません | JAN STUDIO</title><link rel="stylesheet" href="/assets/css/style.css?v=8"></head><body><main class="container" style="padding:120px 24px"><h1>ページが見つかりません</h1><p>${escapeHtml(message)}</p><p><a href="/works">撮影実績を見る</a></p></main></body></html>`, {
+  return new Response(`<!DOCTYPE html><html lang="ja"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="robots" content="noindex"><title>ページが見つかりません | JAN STUDIO</title><link rel="stylesheet" href="/assets/css/reset.css?v=9"><link rel="stylesheet" href="/assets/css/style.css?v=14"></head><body><main class="container" style="padding:120px 24px"><h1>ページが見つかりません</h1><p>${escapeHtml(message)}</p><p><a href="/works">撮影実績を見る</a></p></main></body></html>`, {
     status: 404,
-    headers: { "Content-Type": "text/html; charset=UTF-8", "Cache-Control": "no-store" }
+    headers: { ...PAGE_SECURITY_HEADERS, "Content-Type": "text/html; charset=UTF-8", "Cache-Control": "no-store" }
   });
 }
 
 export function htmlResponse(html) {
   return new Response(html, {
     headers: {
+      ...PAGE_SECURITY_HEADERS,
       "Content-Type": "text/html; charset=UTF-8",
       "Cache-Control": "public, max-age=60, s-maxage=300, stale-while-revalidate=86400",
       "X-Content-Type-Options": "nosniff",
@@ -125,3 +126,12 @@ export function htmlResponse(html) {
     }
   });
 }
+
+// Pages Functions のレスポンスには _headers が適用されないため、明示して揃える。
+const PAGE_SECURITY_HEADERS = {
+  "X-Content-Type-Options": "nosniff",
+  "Referrer-Policy": "strict-origin-when-cross-origin",
+  "X-Frame-Options": "DENY",
+  "Permissions-Policy": "camera=(), microphone=(), geolocation=()",
+  "Content-Security-Policy": "frame-ancestors 'none'; object-src 'none'; base-uri 'self'"
+};

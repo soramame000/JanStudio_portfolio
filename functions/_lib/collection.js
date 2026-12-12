@@ -1,0 +1,1 @@
+export const artworkPaths = ["/works/conjure","/works/safekeeping","/works/attendance","/works/abdication","/works/coronation","/works/a-brief-reign","/works/two-ways-of-being-home","/works/holding-the-line","/works/she-is-still-here","/works/six-seconds-in-the-third-division","/works/the-one-handed-selector","/works/box-seats","/works/addressed","/works/her-own-timing"];

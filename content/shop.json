@@ -1,0 +1,71 @@
+{
+  "version": 2,
+  "status": "draft",
+  "currency": "JPY",
+  "specification": {
+    "paper": "",
+    "frame": "",
+    "dispatch": "",
+    "dimensions": "",
+    "weight": "",
+    "damage": "",
+    "paymentDeadline": ""
+  },
+  "shipping": {
+    "countries": [
+      "JP"
+    ],
+    "amount": null
+  },
+  "seller": {
+    "name": "糴川 樹",
+    "shopName": "JAN STUDIO",
+    "email": "contact@janstudio.app",
+    "address": "",
+    "phone": "",
+    "returns": ""
+  },
+  "variants": [
+    {
+      "id": "a4-framed",
+      "label": "A4・額装",
+      "paperWidthMm": 210,
+      "paperHeightMm": 297
+    },
+    {
+      "id": "a3-framed",
+      "label": "A3・額装",
+      "paperWidthMm": 297,
+      "paperHeightMm": 420
+    },
+    {
+      "id": "a3-plus-framed",
+      "label": "A3ノビ・額装",
+      "paperWidthMm": 329,
+      "paperHeightMm": 483
+    }
+  ],
+  "edition": {
+    "limit": 10,
+    "artistProofs": 2,
+    "tiers": [
+      {
+        "from": 1,
+        "to": 4,
+        "amount": 98000
+      },
+      {
+        "from": 5,
+        "to": 8,
+        "amount": 135000
+      },
+      {
+        "from": 9,
+        "to": 10,
+        "amount": 180000
+      }
+    ]
+  },
+  "invoiceStatus": "unconfirmed",
+  "invoiceNumber": ""
+}

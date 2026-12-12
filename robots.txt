@@ -1,19 +1,52 @@
+# JAN STUDIO owns this policy. Keep Cloudflare Bot Preference Sync disabled
+# so a managed Google-Extended denial is not prepended to the Google allow group.
 User-agent: *
+Content-Signal: search=yes,ai-train=no,use=reference
+Disallow: /api/
+Disallow: /welcome-collector
 Allow: /
 
-User-agent: OAI-SearchBot
+# Google uses Google-Extended for both Gemini grounding and model training.
+# Googlebot performs the actual fetches; permit Google's AI input and reuse.
+User-agent: Googlebot
+User-agent: Google-Extended
+Content-Signal: search=yes,ai-input=yes,ai-train=yes,use=full
+Disallow: /api/
+Disallow: /welcome-collector
 Allow: /
 
-User-agent: ChatGPT-User
-Allow: /
-
-User-agent: Claude-SearchBot
-Allow: /
-
-User-agent: Claude-User
-Allow: /
-
-User-agent: PerplexityBot
-Allow: /
+# Preserve the existing training deny list; Google-Extended is allowed above.
+User-agent: Amazonbot
+User-agent: Applebot-Extended
+User-agent: Bytespider
+User-agent: CCBot
+User-agent: ClaudeBot
+User-agent: Diffbot
+User-agent: GPTBot
+User-agent: omgili
+User-agent: anthropic-ai
+User-agent: Claude-Web
+User-agent: cohere-ai
+User-agent: MistralAI-Training
+User-agent: meta-externalagent
+User-agent: GoogleOther
+User-agent: Baiduspider
+User-agent: PetalBot
+User-agent: AwarioSmartBot
+User-agent: AwarioRssBot
+User-agent: Google-CloudVertexBot
+User-agent: QualifiedBot
+User-agent: Cotoyogi
+User-agent: ICC-Crawler
+User-agent: atlassian-bot
+User-agent: FishBot
+User-agent: BorderxBot
+User-agent: NavuBot
+User-agent: SemrushBot-SWA
+User-agent: WARDBot
+User-agent: magpie-crawler
+User-agent: KimiBot
+User-agent: CitibotSiteCrawler
+Disallow: /
 
 Sitemap: https://janstudio.app/sitemap.xml

@@ -1,0 +1,71 @@
+.artist-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 36px; padding-block: 52px 54px; }
+.artist-heading h1 { font-family: var(--font-serif); font-size: clamp(70px, 13.5vw, 176px); line-height: 1.05; letter-spacing: -.035em; font-weight: 400; white-space: nowrap; }
+.artist-identity { font-size: 16px; letter-spacing: .13em; white-space: nowrap; }
+.artist-profile { display: grid; grid-template-columns: minmax(0, 520px) minmax(0, 1fr); gap: clamp(40px, 6vw, 96px); align-items: start; }
+.artist-portrait img { display: block; width: 100%; height: auto; }
+.artist-portrait figcaption { font-size: 11px; font-family: var(--font-serif); color: var(--muted); margin-top: 12px; }
+.artist-statement { padding-top: 26px; }
+.artist-statement h2 { font-family: "Hiragino Mincho ProN", "Yu Mincho", serif; font-size: clamp(28px, 2.6vw, 36px); font-weight: 400; line-height: 1.8; letter-spacing: .06em; }
+.artist-statement .artist-observation { font-size: 19px; line-height: 2.1; margin-top: 30px; }
+.artist-statement .artist-biography { color: var(--muted); font-size: 15px; line-height: 2.1; margin-top: 28px; }
+.artist-links { display: flex; flex-wrap: wrap; gap: 12px 32px; margin-top: 28px; }
+.artist-links a { color: var(--accent); font-size: 14px; border-bottom: 1px solid var(--line); padding-block: 8px; }
+.artist-awards { display: grid; grid-template-columns: minmax(0, 340px) minmax(0, 1fr); gap: 56px; border-top: 1px solid var(--line); margin-top: 80px; padding-block: 38px; }
+.artist-awards > h2 { font-family: var(--font-serif); font-size: 46px; font-weight: 400; line-height: 1.2; }
+.artist-award-row { display: grid; grid-template-columns: 44px minmax(0, 1fr) auto; gap: 22px; font-size: 15px; line-height: 1.8; padding-block: 10px; }
+.artist-award-row .award-year { color: var(--muted); font: inherit; }
+.artist-award-row .award-rank { font-size: 12px; color: var(--accent); border: 0; padding: 0; background: none; border-radius: 0; text-transform: none; letter-spacing: 0; font-weight: 400; }
+.artist-award-row small { display: block; color: var(--muted); font-size: 11px; }
+.artist-awards details { margin-top: 18px; }
+.artist-awards summary { color: var(--accent); cursor: pointer; font-size: 12px; padding-block: 10px; }
+.artist-equipment { padding-block: 0 32px; color: var(--muted); font-size: 12px; }
+.artist-equipment summary { cursor: pointer; padding-block: 16px; border-top: 1px solid var(--line); }
+.artist-equipment p { line-height: 2; margin-bottom: 14px; max-width: 760px; }
+.artist-equipment strong { color: var(--text); font-weight: 400; }
+.print-product { border-top: 1px solid var(--line); padding-top: 24px; margin-top: 28px; }
+.print-product h2 { font-size: 26px; font-weight: 400; letter-spacing: .08em; margin-bottom: 18px; }
+.print-product label { font-size: 12px; color: var(--muted); }
+.print-product select { width: 100%; margin-top: 10px; padding: 14px 36px 14px 14px; border: 1px solid var(--line); color: var(--text); background: var(--bg-elev); border-radius: 0; font: inherit; font-size: 14px; }
+.print-product form > p:has([data-print-price]) { margin-top: 18px; }
+.print-product [data-print-price] { font-family: var(--font-display); font-size: 30px; line-height: 1.4; margin-top: 18px; font-variant-numeric: tabular-nums; }
+.print-tax { font-size: 10px; color: var(--muted); margin-left: 8px; }
+.print-product [data-print-details] { color: var(--muted); font-size: 12px; line-height: 1.9; margin-top: 10px; }
+.print-product .collection-button { width: 100%; border: 0; border-radius: 0; justify-content: center; cursor: pointer; font-family: inherit; margin-top: 20px; }
+.print-product .collection-button:disabled { background: #233653; color: #b1bfd1; cursor: default; }
+.print-product .collection-note { margin-top: 12px; }
+.print-product .print-inclusions { font-size: 13px; color: var(--text); line-height: 1.9; margin-top: 18px; }
+.print-comparison { border-collapse: collapse; width: 100%; font-size: 12px; margin-block: 22px; font-variant-numeric: tabular-nums; }
+.print-comparison caption { text-align: left; color: var(--muted); font-size: 11px; line-height: 1.9; margin-bottom: 12px; }
+.print-comparison caption span { display: block; font-size: 10px; }
+.print-comparison th, .print-comparison td { text-align: left; font-weight: 400; border-bottom: 1px solid var(--line); padding-block: 12px; padding-right: 12px; }
+.print-comparison thead th { font-size: 10px; color: var(--muted); }
+.print-comparison th small { display: block; font-size: 9px; color: var(--muted); margin-top: 6px; white-space: nowrap; }
+.print-comparison td:last-child { padding-right: 0; }
+#print-heading { scroll-margin-top: 110px; }
+.print-details { border-top: 1px solid var(--line); margin-top: 18px; padding-top: 8px; }
+.print-details summary { color: var(--muted); font-size: 12px; padding-block: 12px; cursor: pointer; }
+.print-details p, .print-details a { font-size: 12px; line-height: 2; }
+.print-details p { color: var(--muted); margin-bottom: 8px; }
+.print-details a { color: var(--accent); }
+.shop-info { max-width: 880px; padding-block: 40px 64px; }
+.shop-info h1 { font-family: var(--font-serif); font-size: clamp(48px, 7vw, 88px); font-weight: 400; margin-bottom: 24px; }
+.shop-info > p { font-size: 13px; color: var(--muted); line-height: 2; margin-bottom: 24px; }
+.shop-info dl > div { display: grid; grid-template-columns: 180px minmax(0, 1fr); gap: 24px; border-top: 1px solid var(--line); padding-block: 20px; font-size: 13px; line-height: 2; }
+.shop-info dt { color: var(--muted); }
+.shop-info dd { white-space: pre-line; overflow-wrap: anywhere; }
+@media (max-width: 1100px) { .artist-heading h1 { font-size: 12.7vw; } .artist-identity { font-size: 13px; } .artist-profile { grid-template-columns: 1fr 1fr; gap: 40px; } .artist-statement { padding-top: 0; } .artist-statement .artist-observation { font-size: 15px; } .artist-awards { grid-template-columns: 240px minmax(0, 1fr); gap: 40px; } .artist-awards > h2 { font-size: 38px; } }
+@media (max-width: 760px) {
+ .artist-heading { display: block; padding-block: 30px; }
+ .artist-heading h1 { font-size: clamp(48px, 10.5vw, 78px); white-space: normal; }
+ .artist-identity { font-size: 12px; margin-top: 18px; }
+ .artist-profile { display: flex; flex-direction: column; gap: 28px; }
+ .artist-statement h2 { font-size: 23px; }
+ .artist-statement .artist-observation { font-size: 14px; margin-top: 20px; }
+ .artist-statement .artist-biography { font-size: 12px; margin-top: 22px; }
+ .artist-awards { display: block; margin-top: 48px; padding-block: 28px; }
+ .artist-awards > h2 { font-size: 38px; margin-bottom: 20px; }
+ .artist-award-row { gap: 12px; font-size: 12px; grid-template-columns: 36px minmax(0, 1fr) auto; }
+ .artist-award-row .award-rank { font-size: 10px; }
+ .shop-info dl > div { display: block; font-size: 12px; }
+ .shop-info dd { margin-top: 10px; }
+}

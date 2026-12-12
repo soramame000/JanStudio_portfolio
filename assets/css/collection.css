@@ -1,0 +1,148 @@
+.collection-heading { padding-block: 32px 18px; gap: 48px; }
+.collection-heading h1 { font-size: clamp(58px, 8.5vw, 132px); }
+.collection-tagline { font-size: 17px; letter-spacing: .13em; line-height: 2; flex-shrink: 0; }
+.collection-intro { max-width: 650px; font-size: 13px; color: var(--muted); line-height: 2.2; margin-bottom: 44px; }
+.collection-feature { display: grid; grid-template-columns: minmax(0, 520px) minmax(0, 1fr); align-items: center; gap: clamp(48px, 7vw, 112px); margin-bottom: 96px; }
+.collection-image { display: block; overflow: hidden; background: var(--bg-elev); }
+.collection-image img { display: block; width: 100%; height: auto; transition: opacity .25s; }
+.collection-image:hover img { opacity: .9; }
+.collection-feature h2 { font-family: var(--font-serif); font-size: clamp(58px, 6vw, 88px); font-weight: 400; line-height: 1.15; margin-block: 10px 26px; }
+.collection-kicker { font-family: var(--font-display); color: var(--accent); font-size: 11px; letter-spacing: .14em; }
+.collection-award { font-size: 15px; line-height: 1.9; }
+.collection-award span { color: var(--muted); font-size: 12px; }
+.collection-button { display: inline-flex; align-items: center; justify-content: space-between; gap: 36px; background: var(--brand-blue); color: #fff; padding: 19px 26px; margin-top: 30px; font-size: 14px; line-height: 1.8; transition: background .2s; }
+.collection-button:hover { background: #225fff; color: #fff; }
+.collection-button span { font-size: 20px; }
+.collection-note { font-size: 11px; line-height: 1.9; color: var(--muted); margin-top: 12px; }
+.collection-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 72px 64px; align-items: start; }
+.collection-entry:nth-child(even) { padding-top: 80px; }
+.collection-entry-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 24px; margin-bottom: 18px; }
+.collection-entry h2 { font-family: var(--font-serif); font-size: clamp(32px, 3.4vw, 48px); line-height: 1.15; font-weight: 400; }
+.collection-entry-heading > span { color: var(--accent); font-family: var(--font-display); font-size: 11px; }
+.collection-entry .collection-award { margin-top: 18px; }
+.collection-series { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.collection-text-link { display: inline-block; padding-block: 10px; color: var(--accent); font-size: 12px; }
+.collection-process { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; padding-block: 48px; margin-top: 96px; border-top: 1px solid var(--line); }
+.collection-process h2 { font-size: 32px; font-weight: 400; margin-top: 12px; letter-spacing: .1em; }
+.collection-process > div > p:not([class]) { font-size: 13px; line-height: 2.2; color: var(--muted); }
+.collection-back { display: inline-block; color: var(--accent); font-size: 13px; margin-block: 28px; padding-block: 8px; }
+.artwork-layout { display: grid; grid-template-columns: minmax(0, 560px) minmax(0, 1fr); gap: clamp(48px, 6vw, 96px); align-items: start; padding-bottom: 42px; }
+.artwork-images figure + figure { margin-top: 32px; }
+.artwork-images img { display: block; width: 100%; height: auto; }
+.artwork-images figcaption { font-size: 10px; color: var(--muted); margin-top: 12px; }
+.artwork-copy h1 { font-family: var(--font-serif); font-size: clamp(52px, 6vw, 88px); line-height: 1.06; letter-spacing: -.025em; font-weight: 400; overflow-wrap: anywhere; }
+.artwork-year { font-family: var(--font-serif); margin-top: 22px; font-size: 22px; }
+.artwork-description { font-size: 14px; line-height: 2.2; margin-block: 28px; }
+.artwork-awards { border-top: 1px solid var(--line); padding-block: 24px; }
+.artwork-awards h2 { font-size: 12px; font-weight: 500; margin-bottom: 12px; }
+.artwork-awards li { font-family: var(--font-serif); font-size: 23px; line-height: 1.4; }
+.artwork-awards li + li { margin-top: 22px; }
+.artwork-awards .award-category { font-family: var(--font-body); font-size: 12px; margin-top: 7px; color: var(--muted); line-height: 1.8; }
+.artwork-awards strong { font-weight: 500; color: var(--text); }
+.award-source { display: inline-block; font-family: var(--font-body); color: var(--accent); font-size: 11px; margin-top: 8px; }
+.artwork-awards summary { cursor: pointer; color: var(--accent); font-size: 12px; padding-block: 14px 4px; }
+.artwork-awards details[open] ul { margin-top: 20px; }
+.artwork-publications { margin-top: 32px; padding-top: 24px; border-top: 1px solid var(--line); scroll-margin-top: 120px; }
+.artwork-publications h2 { font-size: 12px; font-weight: 500; margin-bottom: 16px; }
+.artwork-publications ul { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0 48px; }
+.artwork-publications li { padding-block: 14px; border-bottom: 1px solid var(--line); }
+.artwork-publications a { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 16px; font-size: 13px; line-height: 1.8; color: var(--accent); }
+.artwork-publications a small, .artwork-publications p { font-size: 11px; line-height: 1.9; }
+.artwork-publications p { color: var(--muted); margin-top: 6px; overflow-wrap: anywhere; }
+.artwork-purchase { border-top: 1px solid var(--line); padding-top: 24px; }
+.artwork-purchase h2 { font-size: 26px; font-weight: 400; letter-spacing: .08em; }
+.artwork-purchase > p:not(.collection-note) { font-size: 13px; line-height: 2; color: var(--muted); margin-top: 14px; }
+.artwork-purchase .collection-button { width: 100%; gap: 14px; padding: 18px 22px; margin-top: 22px; }
+.collection-next { display: flex; justify-content: space-between; gap: 24px; padding-block: 30px; border-top: 1px solid var(--line); font-size: 12px; color: var(--accent); }
+.exhibition-collection { border-top: 1px solid var(--line); padding-block: 36px; display: flex; justify-content: space-between; align-items: center; gap: 32px; }
+.exhibition-collection h2 { font-family: var(--font-serif); font-size: 42px; font-weight: 400; }
+.exhibition-collection p { color: var(--muted); font-size: 13px; margin-top: 8px; }
+.exhibition-collection a { color: var(--accent); font-size: 13px; padding-block: 14px; }
+.print-fields { border: 1px solid var(--line); border-left: 3px solid var(--brand-blue); padding: 24px; margin-bottom: 28px; }
+.print-fields legend { padding-inline: 10px; font-size: 14px; color: var(--accent); }
+.print-selection { display: flex; gap: 18px; align-items: center; margin-block: 0 24px; }
+.print-selection img { width: 80px; max-height: 100px; height: auto; object-fit: contain; }
+.print-selection p { font-family: var(--font-serif); font-size: 26px; }
+.print-selection a { color: var(--accent); font-size: 11px; }
+.print-fields .form-field:last-child { margin-bottom: 0; }
+.artwork-breadcrumb { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; padding-block: 30px; color: var(--muted); font-size: 11px; line-height: 1.8; }
+.artwork-breadcrumb a, .artwork-creator { color: var(--accent); }
+.artwork-creator { display: inline-block; font-size: 12px; margin-top: 14px; }
+.artwork-images > .artwork-awards { margin-top: 18px; }
+.award-highlights { display: flex; flex-wrap: wrap; gap: 12px 24px; margin-block: 24px 28px; }
+.award-highlights li { border-left: 2px solid var(--brand-blue); padding-left: 12px; }
+.award-highlights span { display: block; color: var(--muted); font-size: 10px; line-height: 1.8; }
+.award-highlights strong { display: block; font-family: var(--font-serif); font-size: 23px; line-height: 1.4; font-weight: 400; }
+.artwork-story { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(48px, 6vw, 96px); padding-block: 64px; margin-top: 32px; border-top: 1px solid var(--line); scroll-margin-top: 110px; }
+.artwork-story h2 { font-family: "Hiragino Mincho ProN", "Yu Mincho", serif; font-size: clamp(27px, 3vw, 40px); line-height: 1.8; letter-spacing: .05em; font-weight: 400; margin-block: 18px 32px; }
+.artwork-statement p { font-size: 15px; line-height: 2.4; }
+.artwork-statement p + p { margin-top: 22px; }
+.statement-english { margin-top: 28px; }
+.statement-english summary { color: var(--accent); cursor: pointer; font-size: 12px; padding-block: 12px; }
+.statement-english [lang="en"] { font-family: var(--font-serif); color: var(--muted); font-size: 21px; line-height: 1.6; margin-top: 12px; }
+.statement-english p + p { margin-top: 18px; }
+.artwork-background h3 { font-size: 13px; font-weight: 400; margin-bottom: 22px; }
+.artwork-background p { color: var(--muted); font-size: 13px; line-height: 2.3; margin-bottom: 20px; }
+.artwork-space { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 64px; align-items: center; padding-block: 64px; border-top: 1px solid var(--line); scroll-margin-top: 110px; }
+.display-room { position: relative; isolation: isolate; aspect-ratio: 6 / 5; overflow: hidden; background: radial-gradient(ellipse at 50% 0%, #62747d42, transparent 65%), linear-gradient(110deg, #19232b, #26343d 50%, #101920); }
+.display-room::before { content: ""; position: absolute; inset: auto 0 0; height: 13%; background: linear-gradient(165deg, #0d1419, #1e272d); border-top: 1px solid #707b8138; }
+.display-frame { position: absolute; width: var(--frame-width); aspect-ratio: var(--paper-ratio); top: 36%; left: 50%; transform: translate(-50%, -50%); border: 4px solid #101316; background: #e8e5db; box-shadow: 3px 7px 12px #0008; }
+.display-paper { width: 100%; height: 100%; display: grid; place-items: center; padding: 7%; }
+.display-paper img { display: block; width: 100%; height: 100%; min-height: 0; object-fit: contain; }
+.display-bench { position: absolute; width: 65%; height: 3%; background: linear-gradient(#45433d, #212320); bottom: 23%; left: 17.5%; box-shadow: 0 10px 13px #0004; }
+.display-bench::before, .display-bench::after { content: ""; position: absolute; top: 100%; height: 300%; width: 2%; background: #181e21; }
+.display-bench::before { left: 4%; } .display-bench::after { right: 4%; }
+.artwork-space figcaption { color: var(--muted); font-size: 10px; line-height: 1.9; margin-top: 14px; }
+.artwork-space h2 { font-family: "Hiragino Mincho ProN", "Yu Mincho", serif; font-size: clamp(25px, 2.4vw, 34px); line-height: 1.8; font-weight: 400; margin-block: 16px 22px; }
+.artwork-space-copy > p:not([class]) { font-size: 13px; line-height: 2.2; color: var(--muted); }
+.display-sizes { display: flex; gap: 12px; margin-block: 26px 16px; }
+.display-sizes button { font: inherit; font-size: 12px; padding: 10px 22px; border: 1px solid var(--line); background: transparent; color: var(--muted); cursor: pointer; }
+.display-sizes button[aria-pressed="true"] { background: var(--brand-blue); border-color: var(--brand-blue); color: #fff; }
+.display-sizes button:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+.display-selection { font-size: 12px; line-height: 1.9; font-variant-numeric: tabular-nums; }
+.artwork-corporate { margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--line); }
+.artwork-corporate h3 { font-size: 12px; font-weight: 400; margin-bottom: 12px; }
+.artwork-corporate p { color: var(--muted); font-size: 12px; line-height: 2; }
+@media (min-width: 761px) and (min-height: 900px) { .artwork-layout:has(.award-highlights) .artwork-images { position: sticky; top: 110px; } }
+[hidden] { display: none !important; }
+@media (max-width: 1100px) { .collection-heading h1 { font-size: 8vw; } .collection-tagline { font-size: 13px; } .collection-feature { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } .artwork-layout { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 40px; } .artwork-copy h1 { font-size: 62px; } }
+@media (max-width: 760px) {
+  .artwork-breadcrumb { padding-block: 20px; font-size: 10px; }
+  .award-highlights { gap: 14px 20px; }
+  .award-highlights strong { font-size: 22px; }
+  .artwork-story, .artwork-space { grid-template-columns: minmax(0, 1fr); gap: 36px; padding-block: 40px; margin-top: 0; }
+  .artwork-story h2 { font-size: 28px; margin-block: 14px 22px; }
+  .artwork-statement p { font-size: 13px; }
+  .artwork-background p { font-size: 12px; }
+  .artwork-space h2 { font-size: 26px; }
+  .display-room { aspect-ratio: 1.2; }
+  .artwork-publications ul { grid-template-columns: minmax(0, 1fr); }
+  .collection-heading { display: block; padding-block: 26px 16px; }
+  .collection-heading h1 { font-size: clamp(46px, 10.5vw, 78px); white-space: normal; }
+  .collection-tagline { font-size: 13px; margin-top: 20px; }
+  .collection-tagline br { display: none; }
+  .collection-intro { margin-bottom: 28px; font-size: 12px; }
+  .collection-feature { display: block; margin-bottom: 56px; }
+  .collection-feature-copy { padding-top: 24px; }
+  .collection-feature h2 { font-size: 58px; margin-block: 8px 18px; }
+  .collection-button { margin-top: 22px; }
+  .collection-grid { gap: 40px 24px; }
+  .collection-entry:nth-child(even) { padding-top: 40px; }
+  .collection-entry h2 { font-size: 32px; }
+  .collection-entry-heading { gap: 12px; }
+  .collection-award { font-size: 13px; }
+  .collection-award span { font-size: 11px; }
+  .collection-process { grid-template-columns: 1fr; gap: 22px; margin-top: 56px; padding-block: 32px; }
+  .artwork-layout { display: flex; flex-direction: column; gap: 28px; }
+  .artwork-images, .artwork-copy { width: 100%; }
+  .artwork-copy h1 { font-size: 58px; }
+  .artwork-year { font-size: 20px; margin-top: 16px; }
+  .artwork-description { font-size: 13px; margin-block: 22px; }
+  .collection-back { margin-block: 18px; }
+  .collection-next { font-size: 11px; }
+  .exhibition-collection { display: block; padding-block: 28px; }
+  .exhibition-collection h2 { font-size: 36px; }
+  .exhibition-collection a { display: inline-block; margin-top: 12px; }
+  .print-fields { padding: 16px; }
+}
+@media (max-width: 480px) { .collection-grid { display: block; } .collection-entry, .collection-entry:nth-child(even) { padding: 0; margin-bottom: 40px; } .artwork-purchase .collection-button { font-size: 12px; padding: 18px; } }

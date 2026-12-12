@@ -1,0 +1,10 @@
+{
+  // 実際のリソースを作成し、IDを設定してからwrangler.jsoncへ反映する例です。
+  "d1_databases": [{"binding":"EDITION_DB","database_name":"janstudio-editions-production","database_id":"REPLACE_WITH_REAL_D1_ID","migrations_dir":"migrations"}],
+  "r2_buckets": [{"binding":"VIEWING_IMAGES","bucket_name":"janstudio-private-viewings-production"}],
+  "env": {"preview": {
+    "vars":{"ENVIRONMENT":"preview","STRIPE_MODE":"test","CHECKOUT_ENABLED":"false","VIEWING_ENABLED":"false","VIEWING_RETENTION_ENABLED":"false","BANK_TRANSFER_ENABLED":"false"},
+    "d1_databases":[{"binding":"EDITION_DB","database_name":"janstudio-editions-preview","database_id":"REPLACE_WITH_SEPARATE_PREVIEW_D1_ID","migrations_dir":"migrations"}],
+    "r2_buckets":[{"binding":"VIEWING_IMAGES","bucket_name":"janstudio-private-viewings-preview"}]
+  }}
+}

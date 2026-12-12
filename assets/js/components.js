@@ -10,13 +10,10 @@ class SiteHeader extends HTMLElement {
               <span></span><span></span>
             </button>
             <ul id="global-nav-list">
-              <li><a href="/">Top</a></li>
               <li><a href="/works">Works</a></li>
-              <li><a href="/services">Services</a></li>
-              <li><a href="/journal">Journal</a></li>
+              <li><a href="/awards">Awards</a></li>
               <li><a href="/about">About</a></li>
-              <li><a href="/palmares">Palmarès</a></li>
-              <li><a href="/contact" class="nav-cta">Contact</a></li>
+              <li><a href="/contact">Contact</a></li>
             </ul>
           </nav>
         </div>
@@ -40,6 +37,20 @@ class SiteHeader extends HTMLElement {
           navToggle.setAttribute("aria-expanded", "false");
           document.body.style.overflow = "";
         }
+      });
+      this.addEventListener("keydown", (e) => {
+        if (e.key === "Escape" && navList.classList.contains("is-open")) {
+          navList.classList.remove("is-open");
+          navToggle.setAttribute("aria-expanded", "false");
+          document.body.style.overflow = "";
+          navToggle.focus();
+        }
+      });
+      window.matchMedia("(min-width: 861px)").addEventListener("change", (e) => {
+        if (!e.matches) return;
+        navList.classList.remove("is-open");
+        navToggle.setAttribute("aria-expanded", "false");
+        document.body.style.overflow = "";
       });
     }
 
@@ -76,7 +87,7 @@ class SiteHeader extends HTMLElement {
     const path = window.location.pathname.replace(/\/+$/, "") || "/";
     this.querySelectorAll("#global-nav-list a").forEach((link) => {
       const href = new URL(link.href, window.location.origin).pathname.replace(/\/+$/, "") || "/";
-      if (href === path) {
+      if (href === path || (href === "/awards" && path.startsWith("/awards/"))) {
         link.setAttribute("aria-current", "page");
       } else {
         link.removeAttribute("aria-current");
@@ -89,6 +100,18 @@ customElements.define("site-header", SiteHeader);
 class SiteFooter extends HTMLElement {
   connectedCallback() {
     const year = new Date().getFullYear();
+    if (document.body.classList.contains("page-exhibition")) {
+      this.innerHTML = `
+        <footer class="exhibition-footer exhibition-shell">
+          <p>© ${year} JAN STUDIO</p>
+          <nav aria-label="フッターナビゲーション">
+            <a href="/awards">Prints</a>
+            <a href="/contact">Contact</a>
+            <a href="https://www.instagram.com/jantsuruoka_etuning" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+          </nav>
+        </footer>`;
+      return;
+    }
     this.innerHTML = `
       <footer class="site-footer">
         <div class="container footer-inner">
@@ -111,10 +134,9 @@ class SiteFooter extends HTMLElement {
               <div class="footer-nav">
                 <ul>
                   <li><a href="/works">Works</a></li>
+                  <li><a href="/awards">Awards / Prints</a></li>
                   <li><a href="/services">Services</a></li>
-                  <li><a href="/journal">Journal</a></li>
-                  <li><a href="/about">About</a></li>
-                  <li><a href="/palmares">Palmarès</a></li>
+                      <li><a href="/about">About</a></li>
                   <li><a href="/contact">Contact</a></li>
                 </ul>
               </div>
@@ -147,3 +169,10 @@ class SiteFooter extends HTMLElement {
   }
 }
 customElements.define("site-footer", SiteFooter);
+
+// 画像上の簡単な保存・ドラッグ操作を抑止。テキストや通常のブラウザ操作は妨げない。
+for (const type of ["contextmenu", "dragstart"]) {
+  document.addEventListener(type, (event) => {
+    if (event.target instanceof Element && event.target.closest("img")) event.preventDefault();
+  });
+}

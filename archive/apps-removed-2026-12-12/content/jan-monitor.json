@@ -1,0 +1,21 @@
+{
+  "name": "JAN Monitor",
+  "developer": "JAN STUDIO",
+  "route": "/apps/jan-monitor",
+  "tagline": "写真を撮る、その時間も残す。",
+  "description": "JAN Monitorは、外部カメラの映像をAndroidに映し、撮影中の画面を記録できるモニター・レコーダー。写真はカメラに、撮影の流れはスマートフォンに。写真家が撮影現場のために作った道具です。",
+  "platform": "Android",
+  "operatingSystem": "Android 10以上",
+  "requirements": "Android 10以上の64bit ARM端末。USBホスト機能と対応するUVCキャプチャー機器が必要です。",
+  "status": { "key": "preparing", "label": "Google Play公開準備中" },
+  "price": { "amount": 980, "currency": "JPY", "qualifier": "販売予定価格", "note": "税込・買い切り" },
+  "storeUrl": "",
+  "contactEmail": "contact@janstudio.app",
+  "images": {
+    "icon": { "url": "/assets/apps/jan-monitor/icon-512.png", "width": 512, "height": 512, "alt": "JAN Monitorのアプリアイコン" },
+    "feature": { "url": "/assets/apps/jan-monitor/feature-1024x500.png", "width": 1024, "height": 500, "alt": "JAN Monitorの紹介画像。カメラ画面をAndroidに記録。本体・microSD保存と端末マイク録音に対応。UVC対応キャプチャーが必要です。" },
+    "storage": { "url": "/assets/apps/jan-monitor/01-storage.png", "width": 1280, "height": 720, "alt": "JAN Monitorの保存先選択画面。本体ストレージとmicroSDの選択肢と空き容量を表示。" },
+    "settings": { "url": "/assets/apps/jan-monitor/02-settings.png", "width": 1280, "height": 720, "alt": "JAN Monitorの録画と保存の設定画面。録画画質、端末内蔵マイク、誤操作防止の設定。" },
+    "connection": { "url": "/assets/apps/jan-monitor/03-connection.png", "width": 1280, "height": 720, "alt": "JAN Monitorの接続案内画面。カメラのHDMI出力からUSBキャプチャーを経由してAndroidにつなぐ手順。" }
+  }
+}

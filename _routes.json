@@ -1,5 +1,1 @@
-{
-  "version": 1,
-  "include": ["/journal/*", "/project/*", "/sitemap.xml"],
-  "exclude": []
-}
+{"version":1,"include":["/api/*","/works/*","/welcome-collector","/sitemap.xml"],"exclude":[]}

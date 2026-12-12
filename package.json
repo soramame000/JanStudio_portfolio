@@ -1,0 +1,18 @@
+{
+  "name": "jan-studio-portfolio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build-site.mjs",
+    "studio": "node tools/studio/server.mjs",
+    "studio:app": "./script/build_and_run.sh",
+    "studio:app:build": "./script/build_and_run.sh --build-only",
+    "preview": "api-proxy/node_modules/.bin/wrangler pages dev dist --port 8790",
+    "stripe:plan": "node scripts/stripe-links.mjs",
+    "stripe:test": "node scripts/stripe-links.mjs --apply",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=22.13"
+  }
+}

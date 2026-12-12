@@ -1,0 +1,11 @@
+/awards /works 301
+/awards/:slug /works/:slug 301
+/contact /private-viewing 301
+/shop-info /legal 301
+/services /for-business 301
+/journal /works 302
+/journal/* /works 302
+/project /photographs 301
+/project/* /photographs 301
+/apps / 301
+/apps/* / 301

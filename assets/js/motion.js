@@ -211,13 +211,14 @@
     const wrap = document.getElementById("chapters");
     const track = document.getElementById("chapters-track");
     if (!wrap || !track) return;
-    if (reduceMotion || window.matchMedia("(max-width: 860px)").matches) return;
+    if (reduceMotion) return;
 
-    wrap.classList.add("is-pinned");
-
+    const desktop = window.matchMedia("(min-width: 861px)");
+    let pinned = false;
     let ticking = false;
     const update = () => {
       ticking = false;
+      if (!pinned) return;
       const rect = wrap.getBoundingClientRect();
       const total = wrap.offsetHeight - window.innerHeight;
       if (total <= 0) return;
@@ -225,15 +226,30 @@
       const max = track.scrollWidth - window.innerWidth;
       track.style.transform = `translate3d(${(-progress * max).toFixed(1)}px, 0, 0)`;
     };
+    const syncMode = () => {
+      const shouldPin = desktop.matches;
+      if (pinned === shouldPin) {
+        if (pinned) update();
+        return;
+      }
+
+      pinned = shouldPin;
+      wrap.classList.toggle("is-pinned", pinned);
+      if (!pinned) {
+        track.style.transform = "";
+        return;
+      }
+      update();
+    };
     const onScroll = () => {
-      if (!ticking) {
+      if (pinned && !ticking) {
         ticking = true;
         requestAnimationFrame(update);
       }
     };
     window.addEventListener("scroll", onScroll, { passive: true });
-    window.addEventListener("resize", update);
-    update();
+    window.addEventListener("resize", syncMode);
+    syncMode();
   }
 
   /* ---------------------------------------------

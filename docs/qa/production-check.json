@@ -1,0 +1,187 @@
+{
+  "checkedAt": "2026-10-25T21:22:35.797Z",
+  "pages": [
+    {
+      "path": "/",
+      "status": 200,
+      "canonical": true,
+      "h1": 1,
+      "sns": false,
+      "offer": false,
+      "ownership": true
+    },
+    {
+      "path": "/works",
+      "status": 200,
+      "canonical": true,
+      "h1": 1,
+      "sns": false,
+      "offer": false
+    },
+    {
+      "path": "/works/conjure",
+      "status": 200,
+      "canonical": true,
+      "h1": 1,
+      "sns": false,
+      "offer": false
+    },
+    {
+      "path": "/works/abdication",
+      "status": 200,
+      "canonical": true,
+      "h1": 1,
+      "sns": false,
+      "offer": false
+    },
+    {
+      "path": "/works/attendance",
+      "status": 200,
+      "canonical": true,
+      "h1": 1,
+      "sns": false,
+      "offer": false
+    },
+    {
+      "path": "/works/safekeeping",
+      "status": 200,
+      "canonical": true,
+      "h1": 1,
+      "sns": false,
+      "offer": false
+    },
+    {
+      "path": "/works/coronation",
+      "status": 200,
+      "canonical": true,
+      "h1": 1,
+      "sns": false,
+      "offer": false
+    },
+    {
+      "path": "/works/a-brief-reign",
+      "status": 200,
+      "canonical": true,
+      "h1": 1,
+      "sns": false,
+      "offer": false
+    },
+    {
+      "path": "/works/two-ways-of-being-home",
+      "status": 200,
+      "canonical": true,
+      "h1": 1,
+      "sns": false,
+      "offer": false
+    },
+    {
+      "path": "/works/after-the-rite",
+      "status": 200,
+      "canonical": true,
+      "h1": 1,
+      "sns": false,
+      "offer": false
+    },
+    {
+      "path": "/craftsmanship",
+      "status": 200,
+      "canonical": true,
+      "h1": 1,
+      "sns": false,
+      "offer": false
+    },
+    {
+      "path": "/for-business",
+      "status": 200,
+      "canonical": true,
+      "h1": 1,
+      "sns": false,
+      "offer": false
+    },
+    {
+      "path": "/about",
+      "status": 200,
+      "canonical": true,
+      "h1": 1,
+      "sns": false,
+      "offer": false
+    },
+    {
+      "path": "/photographs",
+      "status": 200,
+      "canonical": true,
+      "h1": 1,
+      "sns": false,
+      "offer": false
+    },
+    {
+      "path": "/private-viewing",
+      "status": 200,
+      "canonical": true,
+      "h1": 1,
+      "sns": false,
+      "offer": false
+    },
+    {
+      "path": "/legal",
+      "status": 200,
+      "canonical": true,
+      "h1": 1,
+      "sns": false,
+      "offer": false
+    }
+  ],
+  "redirects": [
+    {
+      "path": "/awards",
+      "status": 301,
+      "to": "/works"
+    },
+    {
+      "path": "/awards/conjure",
+      "status": 301,
+      "to": "/works/conjure"
+    },
+    {
+      "path": "/shop-info",
+      "status": 301,
+      "to": "/legal"
+    },
+    {
+      "path": "/contact",
+      "status": 301,
+      "to": "/private-viewing"
+    },
+    {
+      "path": "/services",
+      "status": 301,
+      "to": "/for-business"
+    },
+    {
+      "path": "/journal",
+      "status": 302,
+      "to": "/works"
+    }
+  ],
+  "receipt": {
+    "status": 200,
+    "cache": "no-store",
+    "robots": "noindex, nofollow",
+    "referrer": "no-referrer",
+    "meta": true
+  },
+  "status": {
+    "checkout": false,
+    "viewing": false
+  },
+  "edition": {
+    "ready": false,
+    "limit": 5,
+    "artistProofs": 2,
+    "next": null,
+    "amount": 98000
+  },
+  "admin": 401,
+  "privatePath": 404,
+  "sitemapCount": 16
+}

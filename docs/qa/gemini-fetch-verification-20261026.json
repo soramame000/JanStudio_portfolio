@@ -1,0 +1,174 @@
+{
+  "testedOn": "2026-10-26",
+  "timezone": "Asia/Tokyo",
+  "site": "https://janstudio.app",
+  "page": "https://janstudio.app/works/conjure",
+  "deployment": "https://aeb70706.janstudio-portfolio.pages.dev",
+  "method": "Compare visible Google tool results with public Conjure GET/HEAD events in a temporary Pages deployment tail; retain no IPs, cookies or authentication headers.",
+  "observedEvents": [
+    {
+      "time": "2026-10-26T09:45:24.675Z",
+      "method": "GET",
+      "path": "/works/conjure",
+      "probe": "control_20261026_1844",
+      "agent": "JanStudioAccessDiagnostic",
+      "status": 200,
+      "outcome": "ok"
+    },
+    {
+      "time": "2026-10-26T09:47:31.855Z",
+      "method": "GET",
+      "path": "/works/conjure",
+      "probe": "google_source_20261026_1847",
+      "agent": "Google-NotebookLM",
+      "status": 200,
+      "outcome": "ok"
+    },
+    {
+      "time": "2026-10-26T10:08:02.813Z",
+      "method": "GET",
+      "path": "/works/conjure",
+      "probe": "task_20261026_1859",
+      "agent": "Google-Agent",
+      "status": 200,
+      "outcome": "ok"
+    }
+  ],
+  "results": {
+    "notebookImport": "Succeeded; inspected imported source text and a source-cited Gemini Argon answer.",
+    "remoteBrowserTask": "Succeeded after owner-approved initial consent and the on-screen remote browsing permission; actual page was visible in Gemini's remote browser.",
+    "firstRemoteBrowserAttempt": "Stopped before page retrieval with USER_DENIED; subsequent authorized attempt succeeded.",
+    "verifiedContent": {
+      "title": "Conjure",
+      "ordinaryEditionsAcrossAllSizes": 5,
+      "artistProofs": 2,
+      "plannedInitialPriceJPY": 98000,
+      "saleStatus": "Preparing for acquisition",
+      "paperAndFraming": "Not yet confirmed"
+    },
+    "normalChat": "Retrieval failed in the comparison test; no matching Conjure GET/HEAD was observed in the live Pages trace during that test. Google's internal retrieval failure remains unconfirmed.",
+    "searchConsole": {
+      "root": "Indexed; owner's manual indexing request visibly confirmed as submitted.",
+      "conjure": "Discovered - currently not indexed at the evening reinspection."
+    },
+    "ownerReport": "Owner reports Claude could read the website; not independently retested in this diagnostic."
+  },
+  "scope": {
+    "remoteTaskAllowed": "Read one specified public URL only.",
+    "excluded": [
+      "Local Chrome access",
+      "Logins",
+      "Purchases",
+      "Inquiry submission"
+    ],
+    "additionalWebsiteProtectionChanges": false,
+    "inferenceLimit": "Successful user-triggered Google fetches do not prove normal Gemini chat, automated crawlers or Google Search indexing have recovered."
+  },
+  "references": [
+    "https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers",
+    "https://developers.google.com/crawling/docs/crawlers-fetchers/google-user-triggered-fetchers",
+    "https://support.google.com/gemini/answer/18766567?hl=en-GB"
+  ],
+  "followupNormalChat": {
+    "observedWindowJST": "2026-10-26 19:54以降（Asia/Tokyo）。実アクセスの時刻はliveConjureEventsを参照。",
+    "originalConversationReview": {
+      "ownerPermission": "Owner explicitly permitted Gemini origin access after the initial narrow-scope approval was rejected.",
+      "firstAdvice": "Located the original Janstudio.appで確認して prompt and its response. The response has no hyperlinks or citation controls; direct retrieval success at that time cannot be established from that response.",
+      "subsequentFailure": "Later responses in the same conversation report GOOGLE_EXTENDED_OPT_OUT and URL_FETCH_STATUS_GOOGLE_EXTENDED_OPT_OUT. These codes are model-reported text, not independently obtained tool metadata."
+    },
+    "archivedVersionComparison": "A new normal chat returned page-specific quotations for the earlier 02bb40e0 /awards/conjure snapshot, the later bee2a37d /works/conjure snapshot, the current Conjure page with a diagnostic parameter, and a Google official crawler document.",
+    "samePageUrlComparison": [
+      {
+        "url": "https://janstudio.app/",
+        "geminiResult": "Failed in two new normal-chat tests."
+      },
+      {
+        "url": "https://janstudio.app/?jan_probe=reader_root_20261026_2000",
+        "geminiResult": "Succeeded; quoted the current Japanese homepage copy."
+      },
+      {
+        "url": "https://janstudio.app/works/conjure",
+        "geminiResult": "Succeeded; quoted the current statement heading."
+      },
+      {
+        "url": "https://janstudio.app/works/conjure?jan_probe=reader_work_20261026_2000",
+        "geminiResult": "Succeeded; quoted the current statement heading."
+      },
+      {
+        "url": "https://janstudio.app/?view=gallery",
+        "geminiResult": "Succeeded in a follow-up normal read; correctly returned the artist name and current Japanese homepage copy."
+      }
+    ],
+    "liveConjureEvents": [
+      {
+        "time": "2026-10-26T10:57:11.763Z",
+        "method": "GET",
+        "path": "/works/conjure",
+        "probe": "normal_20261026_1956",
+        "agent": "other",
+        "status": 200,
+        "outcome": "ok"
+      },
+      {
+        "time": "2026-10-26T10:59:01.891Z",
+        "method": "GET",
+        "path": "/works/conjure",
+        "probe": "reader_work_20261026_2000",
+        "agent": "other",
+        "status": 200,
+        "outcome": "ok"
+      },
+      {
+        "time": "2026-10-26T10:59:01.908Z",
+        "method": "GET",
+        "path": "/works/conjure",
+        "probe": null,
+        "agent": "other",
+        "status": 200,
+        "outcome": "ok"
+      }
+    ],
+    "eventLimit": "The wrapper classified the normal-reader User-Agent as other. Exact diagnostic tokens and timing correlate the events with the normal-chat tests; source IPs were not retained or verified as Google infrastructure.",
+    "directHttpBodyComparison": [
+      {
+        "path": "/",
+        "status": 200,
+        "htmlHash": "6c478ff93e83194048fa1407d4a2c344d85c997fb0d03f39d08237106345318b",
+        "textHash": "73aa0b598ee128d4539e56f6685a63f190bd1d3544e92d31936882728739c920",
+        "xRobots": null,
+        "challenge": null
+      },
+      {
+        "path": "/?jan_probe=body_equivalence_20261026",
+        "status": 200,
+        "htmlHash": "6c478ff93e83194048fa1407d4a2c344d85c997fb0d03f39d08237106345318b",
+        "textHash": "73aa0b598ee128d4539e56f6685a63f190bd1d3544e92d31936882728739c920",
+        "xRobots": null,
+        "challenge": null
+      },
+      {
+        "path": "/works/conjure",
+        "status": 200,
+        "htmlHash": "4c2fd87522fee76e070a0b7e723dea45b249717adfbe4c28b6e0a9e1c4542f97",
+        "textHash": "d705ac2007c54746ef2bf9bd70251f6e983a568098b1846d8dc5f86d7367b168",
+        "xRobots": null,
+        "challenge": null
+      },
+      {
+        "path": "/works/conjure?jan_probe=body_equivalence_20261026",
+        "status": 200,
+        "htmlHash": "22347cc176f207882dbac1afa9609f68234549de638748a909740f32ab526000",
+        "textHash": "d705ac2007c54746ef2bf9bd70251f6e983a568098b1846d8dc5f86d7367b168",
+        "xRobots": null,
+        "challenge": null
+      }
+    ],
+    "bodyComparisonResult": "All direct requests returned 200 without X-Robots-Tag or a Cloudflare challenge header. Homepage raw HTML hashes matched with and without a diagnostic parameter. Conjure text hashes matched with and without a diagnostic parameter.",
+    "currentFinding": "Normal-chat failure is URL-dependent: the bare homepage fails while a parameterized URL for the same body succeeds. The canonical Conjure URL now succeeds in normal chat.",
+    "inference": "A stale URL-specific retrieval or opt-out decision is plausible. The exact internal cause and whether the remaining bare-homepage failure occurs before or at the CDN are not established.",
+    "practicalReadingUrl": "https://janstudio.app/?view=gallery",
+    "websiteRuntimeOrProtectionChangesApplied": false,
+    "canonicalUrlsChanged": false,
+    "remainingLimitation": "The bare homepage normal-chat failure is unresolved; this is a verified alternate reading URL, not proof of universal recovery or Search indexing."
+  }
+}

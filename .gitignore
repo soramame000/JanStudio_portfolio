@@ -17,3 +17,9 @@ build/
 
 # macOS metadata
 ._*
+.dev.vars
+.dev.vars.*
+
+# Local tool settings
+.claude/settings.local.json
+.codex/

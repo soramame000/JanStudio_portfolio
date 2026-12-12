@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#0a0a0b" />
+  <meta name="theme-color" content="#080f15" />
   <title>撮影相談・お問い合わせ | JAN STUDIO</title>
   <meta name="description" content="関西のスポーツ、ライブ・イベント、ポートレート撮影のご相談・お見積りはこちら。内容が固まっていない段階でもJAN STUDIOへお気軽にお問い合わせください。" />
   <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1" />
@@ -14,8 +14,9 @@
   <link
     href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Instrument+Serif:ital@0;1&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap"
     rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/reset.css?v=8" />
-  <link rel="stylesheet" href="assets/css/style.css?v=8" />
+  <link rel="stylesheet" href="assets/css/reset.css?v=9" />
+  <link rel="stylesheet" href="assets/css/style.css?v=14" />
+  <link rel="stylesheet" href="/assets/css/collection.css?v=1" />
 
   <!-- SEO & OGP -->
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
@@ -23,7 +24,7 @@
   <meta property="og:site_name" content="JAN STUDIO">
   <meta property="og:title" content="撮影相談・お問い合わせ | JAN STUDIO">
   <meta property="og:description" content="スポーツ、ライブ・イベント、ポートレート撮影のご相談・お見積り。">
-  <meta property="og:image" content="https://janstudio.app/assets/img/hero-bg.jpg">
+  <meta property="og:image" content="https://janstudio.app/assets/img/hero-bg.webp">
   <meta property="og:image:alt" content="JAN STUDIOへの撮影相談">
   <meta property="og:url" content="https://janstudio.app/contact">
   <meta property="og:type" content="website">
@@ -31,7 +32,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="撮影相談・お問い合わせ | JAN STUDIO">
   <meta name="twitter:description" content="関西を拠点とするJAN STUDIOへの撮影相談・お見積り。">
-  <meta name="twitter:image" content="https://janstudio.app/assets/img/hero-bg.jpg">
+  <meta name="twitter:image" content="https://janstudio.app/assets/img/hero-bg.webp">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -45,7 +46,7 @@
     "about": { "@id": "https://janstudio.app/#organization" }
   }
   </script>
-  <script src="assets/js/components.js?v=9" defer></script>
+  <script src="assets/js/components.js?v=12" defer></script>
 </head>
 
 <body class="page-contact">
@@ -57,7 +58,7 @@
         <p class="page-eyebrow">Contact</p>
         <h1 class="page-title">まずは、<span class="serif-accent" style="color:var(--accent);">話す</span>ことから。</h1>
         <p class="page-lead">
-          撮影に関するご相談やご依頼はこちらのフォームから承ります。お気軽にご相談ください。
+          撮影のご依頼、作品のプリント購入について、こちらのフォームからご相談いただけます。
         </p>
       </div>
     </section>
@@ -86,12 +87,32 @@
             <label for="type">ご用件 <span class="required">*</span></label>
             <select id="type" name="type" required>
               <option value="shoot" selected>撮影のご依頼・ご相談</option>
+              <option value="print">プリント作品の購入相談</option>
               <option value="media">取材・メディア掲載について</option>
               <option value="partner">協力・パートナーシップについて</option>
               <option value="other">その他</option>
             </select>
             <p class="field-error" data-error-for="type"></p>
           </div>
+
+          <fieldset class="print-fields" id="print-fields" hidden disabled>
+            <legend>プリント作品の購入相談</legend>
+            <div class="form-field">
+              <label for="print-work">ご希望の作品 <span class="required">*</span></label>
+              <select id="print-work" name="print_work" required><option value="">作品を選んでください</option></select>
+              <p class="field-error" data-error-for="print_work"></p>
+            </div>
+            <div class="print-selection" id="print-selection" hidden>
+              <img id="print-image" alt="" draggable="false">
+              <div><p id="print-title"></p><a id="print-link" href="/awards">作品を見る ↗</a></div>
+            </div>
+            <input type="hidden" name="print_work_title" value="">
+            <input type="hidden" name="print_work_url" value="">
+            <div class="form-field"><label for="print-size">サイズのご希望</label><input type="text" id="print-size" name="print_size" maxlength="200" placeholder="例）壁に飾りたい・横幅40cm程度・相談して決めたい"></div>
+            <div class="form-field"><label for="print-frame">額装のご希望</label><select id="print-frame" name="print_frame"><option value="相談して決めたい">相談して決めたい</option><option value="プリントのみを希望">プリントのみを希望</option><option value="額装を希望">額装を希望</option></select></div>
+            <div class="form-field"><label for="print-quantity">ご希望の点数</label><input type="number" id="print-quantity" name="print_quantity" min="1" max="100" step="1" value="1" required><p class="field-error" data-error-for="print_quantity"></p></div>
+            <p class="collection-note">サイズ・仕上げ・額装についてご相談のうえ、価格と納期をご案内します。送信時点では注文や決済は確定しません。</p>
+          </fieldset>
 
           <div class="form-field">
             <label for="name">お名前 <span class="required">*</span></label>
@@ -144,22 +165,8 @@
 
   <script src="assets/js/config.js?v=8"></script>
   <script src="assets/js/api.js?v=8"></script>
-  <script src="assets/js/motion.js?v=8"></script>
-  <script src="assets/js/contact.js?v=8"></script>
-  <script>
-    document.addEventListener("DOMContentLoaded", () => {
-      // URLパラメータに応じてご用件を自動選択
-      const params = new URLSearchParams(window.location.search);
-      const type = params.get('type');
-      if (type) {
-        const select = document.getElementById('type');
-        if (select) {
-          const match = Array.from(select.options).find(opt => opt.value === type);
-          if (match) select.value = type;
-        }
-      }
-    });
-  </script>
+  <script src="assets/js/motion.js?v=9"></script>
+  <script src="assets/js/contact.js?v=9"></script>
 </body>
 
 </html>
