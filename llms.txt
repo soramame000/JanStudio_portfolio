@@ -1,20 +1,53 @@
 # JAN STUDIO — Itsuki Serikawa
 
-写真作家・糴川 樹のプライベートギャラリー。
-作品・受賞歴は公式掲載先を参照。受賞とノミネートを区別しています。
-額装エディションは制作・配送条件の準備中。決済受付は開始していません。
-作品の相談・販売開始の案内希望は contact@janstudio.app で受け付けます。
-Conjureはサイン・作品証明書付き。限定数は検討中です。
-価格は公開していません。作品ごとに個別にご相談ください。制作仕様・送料は準備中です。
+> Private gallery of Japanese photographer Itsuki Serikawa (糴川 樹). 14 international award-winning fine art photographs, offered as limited-edition prints by private inquiry.
 
-- [Selected Works](https://janstudio.app/works)
-- [Conjure](https://janstudio.app/works/conjure)
-- [Abdication](https://janstudio.app/works/abdication)
-- [Attendance](https://janstudio.app/works/attendance)
-- [After the Rite — Preparing](https://janstudio.app/works/after-the-rite)
+Itsuki Serikawa is a photographer based in Kansai, Japan, working across fine art, documentary, sports and live music. Awards and nominations are listed separately and link to the organizers’ official pages. Prices, edition sizes and print sizes are not published; each work is arranged individually. Inquiries: contact@janstudio.app. The site is available in Japanese (default) and English (/en/).
+
+写真作家・糴川 樹のプライベートギャラリー。受賞作品14点を掲載し、受賞歴は主催者の公式掲載先を参照しています。受賞とノミネートは区別しています。価格・限定数・サイズは公開しておらず、作品ごとに個別にご相談ください。
+
+## Works (English)
+
+- [Conjure](https://janstudio.app/en/works/conjure) — London Photography Awards 2026, Gold
+- [Safekeeping](https://janstudio.app/en/works/safekeeping) — Global Photography Awards 2026, Silver
+- [Attendance](https://janstudio.app/en/works/attendance) — Global Photography Awards 2026, Silver
+- [Abdication](https://janstudio.app/en/works/abdication) — European Photography Awards 2026, Gold
+- [Coronation](https://janstudio.app/en/works/coronation) — European Photography Awards 2026, Gold
+- [A Brief Reign](https://janstudio.app/en/works/a-brief-reign) — European Photography Awards 2026, Silver
+- [Two Ways of Being Home](https://janstudio.app/en/works/two-ways-of-being-home) — European Photography Awards 2026, Silver
+- [Holding the Line](https://janstudio.app/en/works/holding-the-line) — New York Photography Awards 2026, Silver
+- [She Is Still Here](https://janstudio.app/en/works/she-is-still-here) — New York Photography Awards 2026, Silver
+- [Six Seconds in the Third Division](https://janstudio.app/en/works/six-seconds-in-the-third-division) — New York Photography Awards 2026, Silver
+- [The One-Handed Selector](https://janstudio.app/en/works/the-one-handed-selector) — New York Photography Awards 2026, Silver
+- [Box Seats](https://janstudio.app/en/works/box-seats) — New York Photography Awards 2026, Silver
+- [Addressed](https://janstudio.app/en/works/addressed) — New York Photography Awards 2026, Honorable Mention
+- [Her Own Timing](https://janstudio.app/en/works/her-own-timing) — New York Photography Awards 2026, Honorable Mention
+
+## 作品（日本語）
+
+- [Conjure](https://janstudio.app/works/conjure) — London Photography Awards 2026, Gold
+- [Safekeeping](https://janstudio.app/works/safekeeping) — Global Photography Awards 2026, Silver
+- [Attendance](https://janstudio.app/works/attendance) — Global Photography Awards 2026, Silver
+- [Abdication](https://janstudio.app/works/abdication) — European Photography Awards 2026, Gold
+- [Coronation](https://janstudio.app/works/coronation) — European Photography Awards 2026, Gold
+- [A Brief Reign](https://janstudio.app/works/a-brief-reign) — European Photography Awards 2026, Silver
+- [Two Ways of Being Home](https://janstudio.app/works/two-ways-of-being-home) — European Photography Awards 2026, Silver
+- [Holding the Line](https://janstudio.app/works/holding-the-line) — New York Photography Awards 2026, Silver
+- [She Is Still Here](https://janstudio.app/works/she-is-still-here) — New York Photography Awards 2026, Silver
+- [Six Seconds in the Third Division](https://janstudio.app/works/six-seconds-in-the-third-division) — New York Photography Awards 2026, Silver
+- [The One-Handed Selector](https://janstudio.app/works/the-one-handed-selector) — New York Photography Awards 2026, Silver
+- [Box Seats](https://janstudio.app/works/box-seats) — New York Photography Awards 2026, Silver
+- [Addressed](https://janstudio.app/works/addressed) — New York Photography Awards 2026, Honorable Mention
+- [Her Own Timing](https://janstudio.app/works/her-own-timing) — New York Photography Awards 2026, Honorable Mention
+
+## Pages
+
+- [Artist / About (English)](https://janstudio.app/en/about)
+- [作家について](https://janstudio.app/about)
+- [All works (English)](https://janstudio.app/en/works)
+- [作品一覧](https://janstudio.app/works)
+- [Private Viewing — inquiries (English)](https://janstudio.app/en/private-viewing)
+- [Private Viewing — ご相談](https://janstudio.app/private-viewing)
+- [Collecting Guide (English)](https://janstudio.app/en/collecting)
 - [Collecting Guide — 限定プリントの迎え方](https://janstudio.app/collecting)
-- [Craftsmanship](https://janstudio.app/craftsmanship)
-- [For Business](https://janstudio.app/for-business)
-- [Artist](https://janstudio.app/about)
-- [Private Viewing](https://janstudio.app/private-viewing)
 - [Legal & Privacy](https://janstudio.app/legal)

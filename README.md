@@ -17,6 +17,15 @@ Node.jsによる静的生成とCloudflare Pages Functionsを使います。公�
 
 2026-12-12、所有者の指示により Photographs ページ（`/photographs`）を削除し、`/works` へ301転送にしました。
 
+## 多言語（2026-12-12 追加）
+
+日本語ページが唯一の原本です。ビルド時に `content/i18n/<言語>.json` の辞書で全ページを翻訳し、`/<言語>/` 以下に出力します（現在は英語 `/en/`）。
+
+- 言語を増やすときは `content/i18n/fr.json` のように辞書を1つ足すだけです。ヘッダーの切り替え、`hreflang`、サイトマップは自動で増えます。
+- 辞書は `strings`（完全一致）、`patterns`（正規表現。`$1` はそのまま、`$t1` は翻訳して差し込み）、`script`（ブラウザ用スクリプトとサーバーメッセージ）の3つです。
+- 日本語の文言を変えたり作品を足したりすると、未登録の文言は日本語のまま出力され、ビルドが件数を警告し、`npm test` が失敗します。`I18N_MISSING_DIR=<フォルダ> npm run build` で未登録の一覧を書き出せます。
+- 作品画像の軽量版（WebP）は `node scripts/responsive-images.mjs` で `assets/responsive/` に作ります（要 `cwebp`）。作品画像を追加・差し替えたら実行してください。無い画像はJPEGだけで表示されます。
+
 ## 公開ページ
 
 `/`、`/works`、各 `/works/{id}`、`/works/after-the-rite`、`/collecting`、`/craftsmanship`、`/for-business`、`/about`、`/private-viewing`、`/legal`。

@@ -5,6 +5,10 @@ import { collectingContent } from './collecting.mjs';
 import { workContext, artworkAlt } from './work-context.mjs';
 import { officialPublications, awardSourceLink } from './render-awards.mjs';
 import { artistPage } from './render-artist.mjs';
+import { existsSync } from 'node:fs';
+import path from 'node:path';
+import { ROOT } from './catalog.mjs';
+import { variantUrls, SMALL_WIDTH } from './responsive-images.mjs';
 const origin = 'https://janstudio.app';
 const labels = { 'american-football':'Sports', 'music-event':'Live', portrait:'Portrait', 'fine art':'Fine Art' };
 const paragraphs = (value, cls = '') => String(value || '').split(/\n\s*\n/).filter(Boolean).map(v => `<p${cls ? ` class="${cls}"` : ''}>${esc(v)}</p>`).join('');
@@ -13,7 +17,14 @@ function correspondenceUrl(title = '', email = 'contact@janstudio.app') {
   const body = `JAN STUDIO 糴川 樹 様\n\n【ご検討中の作品】${title || '検討中'}\n【お名前】\n【ご検討サイズ】未定・相談したい\n【ご希望】作品の相談 / 販売開始の案内 / 法人導入\n【ご質問・設置場所について】\n\n`;
   return `mailto:${email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
 }
-export const imageTag = (image, alt, lead=false) => `<img src="${esc(image.url)}" alt="${esc(alt)}" width="${image.width}" height="${image.height}" draggable="false" ${lead ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async">`;
+// WebP variants are optional: without them the page falls back to the JPEG alone.
+function responsive(image, sizes) {
+  const urls = variantUrls(image), has = url => existsSync(path.join(ROOT, url.slice(1)));
+  if (!has(urls.full)) return '';
+  const set = [...(image.width > SMALL_WIDTH && has(urls.small) ? [`${urls.small} ${SMALL_WIDTH}w`] : []), `${urls.full} ${image.width}w`];
+  return ` srcset="${set.join(', ')}" sizes="${sizes}"`;
+}
+export const imageTag = (image, alt, lead=false, sizes='(max-width:760px) 90vw, 45vw') => `<img src="${esc(image.url)}"${responsive(image, sizes)} alt="${esc(alt)}" width="${image.width}" height="${image.height}" draggable="false" ${lead ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async">`;
 export function header(active='') {
   return `<a class="skip-link" href="#main">本文へ</a><header class="gallery-header"><a class="wordmark" href="/" aria-label="JAN STUDIO ホーム">JAN STUDIO<span>ITSUKI SERIKAWA</span></a><button class="menu-toggle" aria-expanded="false" aria-controls="gallery-nav" type="button">Menu <span aria-hidden="true">＋</span></button><nav id="gallery-nav" aria-label="メインナビゲーション">${[['/works','Editions'],['/craftsmanship','Craftsmanship'],['/for-business','For Business'],['/about','Artist']].map(([url,name]) => `<a href="${url}" ${active===url || active.startsWith(url+'/') ? 'aria-current="page"' : ''}>${name}</a>`).join('')}<a class="nav-viewing" href="/private-viewing" ${active==='/private-viewing'?'aria-current="page"':''}>Private Viewing <span aria-hidden="true">↗</span></a></nav></header>`;
 }
@@ -97,7 +108,7 @@ export function artworkPage(work,works,shop) {
 // Wins only: nominations and official selections stay in the CV on /about.
 const rankOrder = ['Gold','Silver','Honorable Mention'];
 export const winsOf = work => work.awards.filter(a=>rankOrder.includes(a.rank)).sort((a,b)=>rankOrder.indexOf(a.rank)-rankOrder.indexOf(b.rank));
-const workCard = (work,i) => `<article class="work-card"><a class="work-card-image" href="/works/${esc(work.id)}">${imageTag(work.images[0],artworkAlt(work))}<span class="image-copyright">© Itsuki Serikawa</span></a><div><h2><a href="/works/${esc(work.id)}">${esc(work.title)}</a></h2><span>${String(i+1).padStart(2,'0')}</span></div><ul class="work-card-awards" aria-label="${esc(work.title)}の受賞">${winsOf(work).map(a=>`<li>${esc(a.name)} ${a.year}<span>${esc(a.rank)} / ${esc(a.category)}</span></li>`).join('')}</ul><p class="work-card-description">${esc(work.description)}</p><a class="text-link" href="/works/${esc(work.id)}">Discover this Edition ↗</a></article>`;
+const workCard = (work,i) => `<article class="work-card"><a class="work-card-image" href="/works/${esc(work.id)}">${imageTag(work.images[0],artworkAlt(work),false,'(max-width:760px) 90vw, 30vw')}<span class="image-copyright">© Itsuki Serikawa</span></a><div><h2><a href="/works/${esc(work.id)}">${esc(work.title)}</a></h2><span>${String(i+1).padStart(2,'0')}</span></div><ul class="work-card-awards" aria-label="${esc(work.title)}の受賞">${winsOf(work).map(a=>`<li>${esc(a.name)} ${a.year}<span>${esc(a.rank)} / ${esc(a.category)}</span></li>`).join('')}</ul><p class="work-card-description">${esc(work.description)}</p><a class="text-link" href="/works/${esc(work.id)}">Discover this Edition ↗</a></article>`;
 const featuredIds=['conjure','abdication','attendance'];
 const orderedWorks = works => [...featuredIds.map(id=>works.find(w=>w.id===id)),...works.filter(w=>!featuredIds.includes(w.id))].filter(Boolean);
 export function editionsPage(works,shop) {

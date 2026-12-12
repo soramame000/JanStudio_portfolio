@@ -102,12 +102,12 @@ export function updatePageMetadata(pages, previous = {}, now = new Date().toISOS
 }
 
 export function sitemapXml(pages) {
-  const entries = pages.map(({ url, lastmod, images = [] }) => {
+  const entries = pages.map(({ url, lastmod, images = [], alternates = [] }) => {
     // Only the build's published preview allowlist is eligible for image discovery.
     const previews = [...new Set(images.map(image => typeof image === "string" ? image : image.url).filter(value => typeof value === "string" && /^\/assets\/previews\/[\w.-]+\.(?:jpe?g|png|webp|avif)$/i.test(value)))];
-    return `  <url><loc>${SITE_ORIGIN}${esc(url)}</loc>${lastmod && Number.isFinite(Date.parse(lastmod)) ? `<lastmod>${esc(lastmod)}</lastmod>` : ""}${previews.map(image => `<image:image><image:loc>${SITE_ORIGIN}${esc(image)}</image:loc></image:image>`).join("")}</url>`;
+    return `  <url><loc>${SITE_ORIGIN}${esc(url)}</loc>${lastmod && Number.isFinite(Date.parse(lastmod)) ? `<lastmod>${esc(lastmod)}</lastmod>` : ""}${alternates.length > 1 ? alternates.map(item => `<xhtml:link rel="alternate" hreflang="${esc(item.lang)}" href="${SITE_ORIGIN}${esc(item.url)}"/>`).join("") : ""}${previews.map(image => `<image:image><image:loc>${SITE_ORIGIN}${esc(image)}</image:loc></image:image>`).join("")}</url>`;
   });
-  return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n${entries.join("\n")}\n</urlset>\n`;
+  return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${entries.join("\n")}\n</urlset>\n`;
 }
 
 export function artworkSeo(work, shop) {
