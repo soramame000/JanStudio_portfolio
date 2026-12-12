@@ -45,7 +45,8 @@ ${sectionHeading('02', 'Edition', '<span id="edition-and-price-heading">エデ�
 <section class="gallery-section" id="print-and-frame-size" aria-labelledby="print-and-frame-size-heading">
 ${sectionHeading('03', 'Print &amp; Frame Size', '<span id="print-and-frame-size-heading">用紙の大きさと、壁面の大きさ。</span>')}
 <p class="section-intro">用紙サイズは、完成した額の外寸ではありません。写真の縦横比、余白、マットとフレームの幅によって、壁面で感じる大きさが変わります。掲載画像と同じ縦横比が用紙全体を満たすとは限らないため、写真を載せる範囲と仕上げも確認してください。</p>
-<dl class="provenance-rows">${sizes}<div><dt>Framed Size</dt><dd>${confirmedOr(shop.specification.dimensions, '額装外寸は未確定です。用紙・マット・フレームを選定後にご案内します。')}<small>重量：${confirmedOr(shop.specification.weight, '額装仕様の確定後にご案内します。')}</small></dd></div></dl>
+<p class="body-note">プリントのサイズは検討中です。飾る場所に合わせて、個別にご相談ください。</p>
+<dl class="provenance-rows"><div><dt>Framed Size</dt><dd>${confirmedOr(shop.specification.dimensions, '額装外寸は未確定です。用紙・マット・フレームを選定後にご案内します。')}<small>重量：${confirmedOr(shop.specification.weight, '額装仕様の確定後にご案内します。')}</small></dd></div></dl>
 <a class="text-link" href="/craftsmanship">Craftsmanship — プリントと額装について ↗</a>
 </section>
 
